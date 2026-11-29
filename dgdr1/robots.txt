@@ -1,0 +1,24 @@
+User-agent: Yandex
+Disallow: /*user/
+Disallow: /*deposit$
+Disallow: /*profile$
+Disallow: /payment/
+
+Clean-param: etext
+Clean-param: theme
+Clean-param: ybaip
+Clean-param: yprqee
+Clean-param: ctime
+Clean-param: error
+Clean-param: deposit_id
+Clean-param: p
+Clean-param: _ym_debug
+Clean-param: open_support
+
+User-agent: *
+Disallow: /*user/
+Disallow: /*deposit$
+Disallow: /*profile$
+Disallow: /payment/
+
+Sitemap: https://dogdrop.io/sitemap.xml

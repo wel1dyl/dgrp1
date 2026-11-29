@@ -1,0 +1,1146 @@
+<!DOCTYPE html><html  class="dark"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Выгодно открывай кейс История в КС2 и выигрывай | DogDrop</title>
+<style cssr-id="n-global">body {
+
+ margin: 0;
+ font-size: 14px;
+ font-family: v-sans, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+ line-height: 1.6;
+ -webkit-text-size-adjust: 100%;
+ -webkit-tap-highlight-color: transparent;
+
+}
+
+body input {
+
+ font-family: inherit;
+ font-size: inherit;
+ 
+}</style>
+<style cssr-id="n-skeleton">.n-skeleton {
+
+ height: 1em;
+ width: 100%;
+ transition:
+ --n-color-start .3s var(--n-bezier),
+ --n-color-end .3s var(--n-bezier),
+ background-color .3s var(--n-bezier);
+ animation: 2s skeleton-loading infinite cubic-bezier(0.36, 0, 0.64, 1);
+ background-color: var(--n-color-start);
+ 
+}
+
+@keyframes skeleton-loading {
+
+ 0% {
+ background: var(--n-color-start);
+ }
+ 40% {
+ background: var(--n-color-end);
+ }
+ 80% {
+ background: var(--n-color-start);
+ }
+ 100% {
+ background: var(--n-color-start);
+ }
+ 
+}</style>
+<style cssr-id="n-select">.n-select {
+
+ z-index: auto;
+ outline: none;
+ width: 100%;
+ position: relative;
+ font-weight: var(--n-font-weight);
+ 
+}
+
+.n-select-menu {
+
+ margin: 4px 0;
+ box-shadow: var(--n-menu-box-shadow);
+ 
+}
+
+.n-select-menu.fade-in-scale-up-transition-leave-active {
+  transform-origin: inherit;
+  transition: opacity .2s cubic-bezier(.4, 0, 1, 1), transform .2s cubic-bezier(.4, 0, 1, 1) ,background-color .3s var(--n-bezier), box-shadow .3s var(--n-bezier);
+}
+
+.n-select-menu.fade-in-scale-up-transition-enter-active {
+  transform-origin: inherit;
+  transition: opacity .2s cubic-bezier(0, 0, .2, 1), transform .2s cubic-bezier(0, 0, .2, 1) ,background-color .3s var(--n-bezier), box-shadow .3s var(--n-bezier);
+}
+
+.n-select-menu.fade-in-scale-up-transition-enter-from, .n-select-menu.fade-in-scale-up-transition-leave-to {
+  opacity: 0;
+  transform:  scale(.9);
+}
+
+.n-select-menu.fade-in-scale-up-transition-leave-from, .n-select-menu.fade-in-scale-up-transition-enter-to {
+  opacity: 1;
+  transform:  scale(1);
+}</style>
+<style cssr-id="n-text">.n-text {
+
+ transition: color .3s var(--n-bezier);
+ color: var(--n-text-color);
+
+}
+
+.n-text.n-text--strong {
+
+ font-weight: var(--n-font-weight-strong);
+ 
+}
+
+.n-text.n-text--italic {
+  font-style: italic;
+}
+
+.n-text.n-text--underline {
+  text-decoration: underline;
+}
+
+.n-text.n-text--code {
+
+ line-height: 1.4;
+ display: inline-block;
+ font-family: var(--n-font-famliy-mono);
+ transition: 
+ color .3s var(--n-bezier),
+ border-color .3s var(--n-bezier),
+ background-color .3s var(--n-bezier);
+ box-sizing: border-box;
+ padding: .05em .35em 0 .35em;
+ border-radius: var(--n-code-border-radius);
+ font-size: .9em;
+ color: var(--n-code-text-color);
+ background-color: var(--n-code-color);
+ border: var(--n-code-border);
+ 
+}</style>
+<style cssr-id="n-button">.n-button {
+
+ margin: 0;
+ font-weight: var(--n-font-weight);
+ line-height: 1;
+ font-family: inherit;
+ padding: var(--n-padding);
+ height: var(--n-height);
+ font-size: var(--n-font-size);
+ border-radius: var(--n-border-radius);
+ color: var(--n-text-color);
+ background-color: var(--n-color);
+ width: var(--n-width);
+ white-space: nowrap;
+ outline: none;
+ position: relative;
+ z-index: auto;
+ border: none;
+ display: inline-flex;
+ flex-wrap: nowrap;
+ flex-shrink: 0;
+ align-items: center;
+ justify-content: center;
+ user-select: none;
+ -webkit-user-select: none;
+ text-align: center;
+ cursor: pointer;
+ text-decoration: none;
+ transition:
+ color .3s var(--n-bezier),
+ background-color .3s var(--n-bezier),
+ opacity .3s var(--n-bezier),
+ border-color .3s var(--n-bezier);
+ 
+}
+
+.n-button.n-button--color .n-button__border {
+  border-color: var(--n-border-color);
+}
+
+.n-button.n-button--color.n-button--disabled .n-button__border {
+  border-color: var(--n-border-color-disabled);
+}
+
+.n-button.n-button--color:not(.n-button--disabled):focus .n-button__state-border {
+  border-color: var(--n-border-color-focus);
+}
+
+.n-button.n-button--color:not(.n-button--disabled):hover .n-button__state-border {
+  border-color: var(--n-border-color-hover);
+}
+
+.n-button.n-button--color:not(.n-button--disabled):active .n-button__state-border {
+  border-color: var(--n-border-color-pressed);
+}
+
+.n-button.n-button--color:not(.n-button--disabled).n-button--pressed .n-button__state-border {
+  border-color: var(--n-border-color-pressed);
+}
+
+.n-button.n-button--disabled {
+  background-color: var(--n-color-disabled);
+  color: var(--n-text-color-disabled);
+}
+
+.n-button.n-button--disabled .n-button__border {
+  border: var(--n-border-disabled);
+}
+
+.n-button:not(.n-button--disabled):focus {
+  background-color: var(--n-color-focus);
+  color: var(--n-text-color-focus);
+}
+
+.n-button:not(.n-button--disabled):focus .n-button__state-border {
+  border: var(--n-border-focus);
+}
+
+.n-button:not(.n-button--disabled):hover {
+  background-color: var(--n-color-hover);
+  color: var(--n-text-color-hover);
+}
+
+.n-button:not(.n-button--disabled):hover .n-button__state-border {
+  border: var(--n-border-hover);
+}
+
+.n-button:not(.n-button--disabled):active {
+  background-color: var(--n-color-pressed);
+  color: var(--n-text-color-pressed);
+}
+
+.n-button:not(.n-button--disabled):active .n-button__state-border {
+  border: var(--n-border-pressed);
+}
+
+.n-button:not(.n-button--disabled).n-button--pressed {
+  background-color: var(--n-color-pressed);
+  color: var(--n-text-color-pressed);
+}
+
+.n-button:not(.n-button--disabled).n-button--pressed .n-button__state-border {
+  border: var(--n-border-pressed);
+}
+
+.n-button.n-button--loading {
+cursor: wait;
+}
+
+.n-button .n-base-wave {
+
+ pointer-events: none;
+ top: 0;
+ right: 0;
+ bottom: 0;
+ left: 0;
+ animation-iteration-count: 1;
+ animation-duration: var(--n-ripple-duration);
+ animation-timing-function: var(--n-bezier-ease-out), var(--n-bezier-ease-out);
+ 
+}
+
+.n-button .n-base-wave.n-base-wave--active {
+  z-index: 1;
+  animation-name: button-wave-spread, button-wave-opacity;
+}
+
+.n-button .n-button__border, .n-button .n-button__state-border {
+
+ position: absolute;
+ left: 0;
+ top: 0;
+ right: 0;
+ bottom: 0;
+ border-radius: inherit;
+ transition: border-color .3s var(--n-bezier);
+ pointer-events: none;
+ 
+}
+
+.n-button .n-button__border {
+  border: var(--n-border);
+}
+
+.n-button .n-button__state-border {
+  border: var(--n-border);
+  border-color: #0000;
+  z-index: 1;
+}
+
+.n-button .n-button__icon {
+
+ margin: var(--n-icon-margin);
+ margin-left: 0;
+ height: var(--n-icon-size);
+ width: var(--n-icon-size);
+ max-width: var(--n-icon-size);
+ font-size: var(--n-icon-size);
+ position: relative;
+ flex-shrink: 0;
+ 
+}
+
+.n-button .n-button__icon .n-icon-slot {
+
+ height: var(--n-icon-size);
+ width: var(--n-icon-size);
+ position: absolute;
+ left: 0;
+ top: 50%;
+ transform: translateY(-50%);
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ 
+}
+
+.n-button .n-button__icon .n-icon-slot.icon-switch-transition-enter-from, .n-button .n-button__icon .n-icon-slot.icon-switch-transition-leave-to {
+  transform: translateY(-50%) scale(0.75);
+  left: 0;
+  top: 50%;
+  opacity: 0;
+}
+
+.n-button .n-button__icon .n-icon-slot.icon-switch-transition-enter-to, .n-button .n-button__icon .n-icon-slot.icon-switch-transition-leave-from {
+  transform: scale(1) translateY(-50%);
+  left: 0;
+  top: 50%;
+  opacity: 1;
+}
+
+.n-button .n-button__icon .n-icon-slot.icon-switch-transition-enter-active, .n-button .n-button__icon .n-icon-slot.icon-switch-transition-leave-active {
+  transform-origin: center;
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transition: all .3s cubic-bezier(.4, 0, .2, 1) !important;
+}
+
+.n-button .n-button__icon.fade-in-width-expand-transition-leave-from, .n-button .n-button__icon.fade-in-width-expand-transition-enter-to {
+  opacity: 1;
+}
+
+.n-button .n-button__icon.fade-in-width-expand-transition-leave-to, .n-button .n-button__icon.fade-in-width-expand-transition-enter-from {
+
+ opacity: 0!important;
+ margin-left: 0!important;
+ margin-right: 0!important;
+ 
+}
+
+.n-button .n-button__icon.fade-in-width-expand-transition-leave-active {
+
+ overflow: hidden;
+ transition:
+ opacity .2s cubic-bezier(.4, 0, .2, 1),
+ max-width .2s cubic-bezier(.4, 0, .2, 1) .1s,
+ margin-left .2s cubic-bezier(.4, 0, .2, 1) .1s,
+ margin-right .2s cubic-bezier(.4, 0, .2, 1) .1s;
+ 
+}
+
+.n-button .n-button__icon.fade-in-width-expand-transition-enter-active {
+
+ overflow: hidden;
+ transition:
+ opacity .2s cubic-bezier(.4, 0, .2, 1) .1s,
+ max-width .2s cubic-bezier(.4, 0, .2, 1),
+ margin-left .2s cubic-bezier(.4, 0, .2, 1),
+ margin-right .2s cubic-bezier(.4, 0, .2, 1);
+ 
+}
+
+.n-button .n-button__content {
+
+ display: flex;
+ align-items: center;
+ flex-wrap: nowrap;
+ min-width: 0;
+ 
+}
+
+.n-button .n-button__content ~ .n-button__icon {
+  margin: var(--n-icon-margin);
+  margin-right: 0;
+}
+
+.n-button.n-button--block {
+
+ display: flex;
+ width: 100%;
+ 
+}
+
+.n-button.n-button--dashed .n-button__border, .n-button.n-button--dashed .n-button__state-border {
+  border-style: dashed !important;
+}
+
+.n-button.n-button--disabled {
+  cursor: not-allowed;
+  opacity: var(--n-opacity-disabled);
+}
+
+@keyframes button-wave-spread {
+  from {
+    box-shadow: 0 0 0.5px 0 var(--n-ripple-color);
+  }
+  to {
+    box-shadow: 0 0 0.5px 4.5px var(--n-ripple-color);
+  }
+}
+
+@keyframes button-wave-opacity {
+  from {
+    opacity: var(--n-wave-opacity);
+  }
+  to {
+    opacity: 0;
+  }
+}</style>
+<style cssr-id="__text-dark-124nuv0-d">.__text-dark-124nuv0-d {
+--n-bezier: cubic-bezier(.4, 0, .2, 1);--n-text-color: rgba(255, 255, 255, 0.82);--n-font-weight-strong: 500;--n-font-famliy-mono: v-mono, SFMono-Regular, Menlo, Consolas, Courier, monospace;--n-code-border-radius: 2px;--n-code-text-color: rgba(255, 255, 255, 0.82);--n-code-color: rgba(255, 255, 255, 0.12);--n-code-border: 1px solid #0000;
+}</style>
+<style cssr-id="vueuc/binder">.v-binder-follower-container {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 0;
+  pointer-events: none;
+  z-index: auto;
+}
+
+.v-binder-follower-content {
+  position: absolute;
+  z-index: auto;
+}
+
+.v-binder-follower-content > * {
+  pointer-events: all;
+}</style>
+<style cssr-id="__button-dark-124nuv0-lsmd-eiefyb">.__button-dark-124nuv0-lsmd-eiefyb {
+--n-bezier: cubic-bezier(.4, 0, .2, 1);--n-bezier-ease-out: cubic-bezier(0, 0, .2, 1);--n-ripple-duration: .6s;--n-opacity-disabled: 0.38;--n-wave-opacity: 0.8;--n-font-weight: 400;--n-color: #0000;--n-color-hover: #0000;--n-color-pressed: #0000;--n-color-focus: #0000;--n-color-disabled: #0000;--n-ripple-color: #FFA826;--n-text-color: #FFFFFF;--n-text-color-hover: #FFFFFF;--n-text-color-pressed: #FFFFFF;--n-text-color-focus: #FFFFFF;--n-text-color-disabled: #FFFFFF;--n-border: none;--n-border-hover: none;--n-border-pressed: none;--n-border-focus: none;--n-border-disabled: none;--n-width: initial;--n-height: 44px;--n-font-size: 14px;--n-padding: 0 10px;--n-icon-size: 18px;--n-icon-margin: 6px;--n-border-radius: 12px;
+}</style>
+<style cssr-id="__button-dark-124nuv0-lsmd-wvlm8c">.__button-dark-124nuv0-lsmd-wvlm8c {
+--n-bezier: cubic-bezier(.4, 0, .2, 1);--n-bezier-ease-out: cubic-bezier(0, 0, .2, 1);--n-ripple-duration: .6s;--n-opacity-disabled: 0.38;--n-wave-opacity: 0.8;--n-font-weight: 400;--n-color: #0000;--n-color-hover: #0000;--n-color-pressed: #0000;--n-color-focus: #0000;--n-color-disabled: #0000;--n-ripple-color: transparent;--n-text-color: #A4A6B3;--n-text-color-hover: #A4A6B3;--n-text-color-pressed: #A4A6B3;--n-text-color-focus: #A4A6B3;--n-text-color-disabled: #A4A6B3;--n-border: none;--n-border-hover: none;--n-border-pressed: none;--n-border-focus: none;--n-border-disabled: none;--n-width: initial;--n-height: 46px;--n-font-size: 14px;--n-padding: 0 10px;--n-icon-size: 18px;--n-icon-margin: 6px;--n-border-radius: 12px;
+}</style>
+<style cssr-id="__button-dark-124nuv0-lsmd-uvl01z">.__button-dark-124nuv0-lsmd-uvl01z {
+--n-bezier: cubic-bezier(.4, 0, .2, 1);--n-bezier-ease-out: cubic-bezier(0, 0, .2, 1);--n-ripple-duration: .6s;--n-opacity-disabled: 0.38;--n-wave-opacity: 0.8;--n-font-weight: 400;--n-color: #0000;--n-color-hover: #0000;--n-color-pressed: #0000;--n-color-focus: #0000;--n-color-disabled: #0000;--n-ripple-color: transparent;--n-text-color: #FFFFFF;--n-text-color-hover: #FFFFFF;--n-text-color-pressed: #FFFFFF;--n-text-color-focus: #FFFFFF;--n-text-color-disabled: #FFFFFF;--n-border: none;--n-border-hover: none;--n-border-pressed: none;--n-border-focus: none;--n-border-disabled: none;--n-width: initial;--n-height: 50px;--n-font-size: 14px;--n-padding: 0 10px;--n-icon-size: 18px;--n-icon-margin: 6px;--n-border-radius: 12px;
+}</style>
+<style cssr-id="n-internal-selection">.n-base-selection {
+
+ --n-padding-single: var(--n-padding-single-top) var(--n-padding-single-right) var(--n-padding-single-bottom) var(--n-padding-single-left);
+ --n-padding-multiple: var(--n-padding-multiple-top) var(--n-padding-multiple-right) var(--n-padding-multiple-bottom) var(--n-padding-multiple-left);
+ position: relative;
+ z-index: auto;
+ box-shadow: none;
+ width: 100%;
+ max-width: 100%;
+ display: inline-block;
+ vertical-align: bottom;
+ border-radius: var(--n-border-radius);
+ min-height: var(--n-height);
+ line-height: 1.5;
+ font-size: var(--n-font-size);
+ 
+}
+
+.n-base-selection .n-base-loading {
+
+ color: var(--n-loading-color);
+ 
+}
+
+.n-base-selection .n-base-selection-tags {
+min-height: var(--n-height);
+}
+
+.n-base-selection .n-base-selection__border, .n-base-selection .n-base-selection__state-border {
+
+ position: absolute;
+ left: 0;
+ right: 0;
+ top: 0;
+ bottom: 0;
+ pointer-events: none;
+ border: var(--n-border);
+ border-radius: inherit;
+ transition:
+ box-shadow .3s var(--n-bezier),
+ border-color .3s var(--n-bezier);
+ 
+}
+
+.n-base-selection .n-base-selection__state-border {
+
+ z-index: 1;
+ border-color: #0000;
+ 
+}
+
+.n-base-selection .n-base-suffix {
+
+ cursor: pointer;
+ position: absolute;
+ top: 50%;
+ transform: translateY(-50%);
+ right: 10px;
+ 
+}
+
+.n-base-selection .n-base-suffix .n-base-suffix__arrow {
+
+ font-size: var(--n-arrow-size);
+ color: var(--n-arrow-color);
+ transition: color .3s var(--n-bezier);
+ 
+}
+
+.n-base-selection .n-base-selection-overlay {
+
+ display: flex;
+ align-items: center;
+ white-space: nowrap;
+ pointer-events: none;
+ position: absolute;
+ top: 0;
+ right: 0;
+ bottom: 0;
+ left: 0;
+ padding: var(--n-padding-single);
+ transition: color .3s var(--n-bezier);
+ 
+}
+
+.n-base-selection .n-base-selection-overlay .n-base-selection-overlay__wrapper {
+
+ flex-basis: 0;
+ flex-grow: 1;
+ overflow: hidden;
+ text-overflow: ellipsis;
+ 
+}
+
+.n-base-selection .n-base-selection-placeholder {
+
+ color: var(--n-placeholder-color);
+ 
+}
+
+.n-base-selection .n-base-selection-placeholder .n-base-selection-placeholder__inner {
+
+ max-width: 100%;
+ overflow: hidden;
+ 
+}
+
+.n-base-selection .n-base-selection-tags {
+
+ cursor: pointer;
+ outline: none;
+ box-sizing: border-box;
+ position: relative;
+ z-index: auto;
+ display: flex;
+ padding: var(--n-padding-multiple);
+ flex-wrap: wrap;
+ align-items: center;
+ width: 100%;
+ vertical-align: bottom;
+ background-color: var(--n-color);
+ border-radius: inherit;
+ transition:
+ color .3s var(--n-bezier),
+ box-shadow .3s var(--n-bezier),
+ background-color .3s var(--n-bezier);
+ 
+}
+
+.n-base-selection .n-base-selection-label {
+
+ height: var(--n-height);
+ display: inline-flex;
+ width: 100%;
+ vertical-align: bottom;
+ cursor: pointer;
+ outline: none;
+ z-index: auto;
+ box-sizing: border-box;
+ position: relative;
+ transition:
+ color .3s var(--n-bezier),
+ box-shadow .3s var(--n-bezier),
+ background-color .3s var(--n-bezier);
+ border-radius: inherit;
+ background-color: var(--n-color);
+ align-items: center;
+ 
+}
+
+.n-base-selection .n-base-selection-label .n-base-selection-input {
+
+ font-size: inherit;
+ line-height: inherit;
+ outline: none;
+ cursor: pointer;
+ box-sizing: border-box;
+ border:none;
+ width: 100%;
+ padding: var(--n-padding-single);
+ background-color: #0000;
+ color: var(--n-text-color);
+ transition: color .3s var(--n-bezier);
+ caret-color: var(--n-caret-color);
+ 
+}
+
+.n-base-selection .n-base-selection-label .n-base-selection-input .n-base-selection-input__content {
+
+ text-overflow: ellipsis;
+ overflow: hidden;
+ white-space: nowrap; 
+ 
+}
+
+.n-base-selection .n-base-selection-label .n-base-selection-label__render-label {
+
+ color: var(--n-text-color);
+ 
+}
+
+.n-base-selection:not(.n-base-selection--disabled):hover .n-base-selection__state-border {
+
+ box-shadow: var(--n-box-shadow-hover);
+ border: var(--n-border-hover);
+ 
+}
+
+.n-base-selection:not(.n-base-selection--disabled).n-base-selection--focus .n-base-selection__state-border {
+
+ box-shadow: var(--n-box-shadow-focus);
+ border: var(--n-border-focus);
+ 
+}
+
+.n-base-selection:not(.n-base-selection--disabled).n-base-selection--active .n-base-selection__state-border {
+
+ box-shadow: var(--n-box-shadow-active);
+ border: var(--n-border-active);
+ 
+}
+
+.n-base-selection:not(.n-base-selection--disabled).n-base-selection--active .n-base-selection-label {
+background-color: var(--n-color-active);
+}
+
+.n-base-selection:not(.n-base-selection--disabled).n-base-selection--active .n-base-selection-tags {
+background-color: var(--n-color-active);
+}
+
+.n-base-selection.n-base-selection--disabled {
+cursor: not-allowed;
+}
+
+.n-base-selection.n-base-selection--disabled .n-base-selection__arrow {
+
+ color: var(--n-arrow-color-disabled);
+ 
+}
+
+.n-base-selection.n-base-selection--disabled .n-base-selection-label {
+
+ cursor: not-allowed;
+ background-color: var(--n-color-disabled);
+ 
+}
+
+.n-base-selection.n-base-selection--disabled .n-base-selection-label .n-base-selection-input {
+
+ cursor: not-allowed;
+ color: var(--n-text-color-disabled);
+ 
+}
+
+.n-base-selection.n-base-selection--disabled .n-base-selection-label .n-base-selection-label__render-label {
+
+ color: var(--n-text-color-disabled);
+ 
+}
+
+.n-base-selection.n-base-selection--disabled .n-base-selection-tags {
+
+ cursor: not-allowed;
+ background-color: var(--n-color-disabled);
+ 
+}
+
+.n-base-selection.n-base-selection--disabled .n-base-selection-placeholder {
+
+ cursor: not-allowed;
+ color: var(--n-placeholder-color-disabled);
+ 
+}
+
+.n-base-selection .n-base-selection-input-tag {
+
+ height: calc(var(--n-height) - 6px);
+ line-height: calc(var(--n-height) - 6px);
+ outline: none;
+ display: none;
+ position: relative;
+ margin-bottom: 3px;
+ max-width: 100%;
+ vertical-align: bottom;
+ 
+}
+
+.n-base-selection .n-base-selection-input-tag .n-base-selection-input-tag__input {
+
+ font-size: inherit;
+ font-family: inherit;
+ min-width: 1px;
+ padding: 0;
+ background-color: #0000;
+ outline: none;
+ border: none;
+ max-width: 100%;
+ overflow: hidden;
+ width: 1em;
+ line-height: inherit;
+ cursor: pointer;
+ color: var(--n-text-color);
+ caret-color: var(--n-caret-color);
+ 
+}
+
+.n-base-selection .n-base-selection-input-tag .n-base-selection-input-tag__mirror {
+
+ position: absolute;
+ left: 0;
+ top: 0;
+ white-space: pre;
+ visibility: hidden;
+ user-select: none;
+ -webkit-user-select: none;
+ opacity: 0;
+ 
+}
+
+.n-base-selection.n-base-selection--warning-status .n-base-selection__state-border {
+border: var(--n-border-warning);
+}
+
+.n-base-selection.n-base-selection--warning-status:not(.n-base-selection--disabled):hover .n-base-selection__state-border {
+
+ box-shadow: var(--n-box-shadow-hover-warning);
+ border: var(--n-border-hover-warning);
+ 
+}
+
+.n-base-selection.n-base-selection--warning-status:not(.n-base-selection--disabled).n-base-selection--active .n-base-selection__state-border {
+
+ box-shadow: var(--n-box-shadow-active-warning);
+ border: var(--n-border-active-warning);
+ 
+}
+
+.n-base-selection.n-base-selection--warning-status:not(.n-base-selection--disabled).n-base-selection--active .n-base-selection-label {
+background-color: var(--n-color-active-warning);
+}
+
+.n-base-selection.n-base-selection--warning-status:not(.n-base-selection--disabled).n-base-selection--active .n-base-selection-tags {
+background-color: var(--n-color-active-warning);
+}
+
+.n-base-selection.n-base-selection--warning-status:not(.n-base-selection--disabled).n-base-selection--focus .n-base-selection__state-border {
+
+ box-shadow: var(--n-box-shadow-focus-warning);
+ border: var(--n-border-focus-warning);
+ 
+}
+
+.n-base-selection.n-base-selection--error-status .n-base-selection__state-border {
+border: var(--n-border-error);
+}
+
+.n-base-selection.n-base-selection--error-status:not(.n-base-selection--disabled):hover .n-base-selection__state-border {
+
+ box-shadow: var(--n-box-shadow-hover-error);
+ border: var(--n-border-hover-error);
+ 
+}
+
+.n-base-selection.n-base-selection--error-status:not(.n-base-selection--disabled).n-base-selection--active .n-base-selection__state-border {
+
+ box-shadow: var(--n-box-shadow-active-error);
+ border: var(--n-border-active-error);
+ 
+}
+
+.n-base-selection.n-base-selection--error-status:not(.n-base-selection--disabled).n-base-selection--active .n-base-selection-label {
+background-color: var(--n-color-active-error);
+}
+
+.n-base-selection.n-base-selection--error-status:not(.n-base-selection--disabled).n-base-selection--active .n-base-selection-tags {
+background-color: var(--n-color-active-error);
+}
+
+.n-base-selection.n-base-selection--error-status:not(.n-base-selection--disabled).n-base-selection--focus .n-base-selection__state-border {
+
+ box-shadow: var(--n-box-shadow-focus-error);
+ border: var(--n-border-focus-error);
+ 
+}
+
+.n-base-selection-popover {
+
+ margin-bottom: -3px;
+ display: flex;
+ flex-wrap: wrap;
+ margin-right: -8px;
+ 
+}
+
+.n-base-selection-tag-wrapper {
+
+ max-width: 100%;
+ display: inline-flex;
+ padding: 0 7px 3px 0;
+ 
+}
+
+.n-base-selection-tag-wrapper:last-child {
+padding-right: 0;
+}
+
+.n-base-selection-tag-wrapper .n-tag {
+
+ font-size: 14px;
+ max-width: 100%;
+ 
+}
+
+.n-base-selection-tag-wrapper .n-tag .n-tag__content {
+
+ line-height: 1.25;
+ text-overflow: ellipsis;
+ overflow: hidden;
+ 
+}</style>
+<style cssr-id="__internal-selection-dark-124nuv0-s-dgqup4">.__internal-selection-dark-124nuv0-s-dgqup4 {
+--n-bezier: cubic-bezier(.4, 0, .2, 1);--n-border: none;--n-border-active: none;--n-border-focus: none;--n-border-hover: none;--n-border-radius: 12px;--n-box-shadow-active: none;--n-box-shadow-focus: none;--n-box-shadow-hover: none;--n-caret-color: #FFA826;--n-color: #30333E;--n-color-active: #30333E;--n-color-disabled: #30333E;--n-font-size: 14px;--n-height: 44px;--n-padding-single-top: 0;--n-padding-multiple-top: 3px;--n-padding-single-right: 16px;--n-padding-multiple-right: 26px;--n-padding-single-left: 12px;--n-padding-multiple-left: 12px;--n-padding-single-bottom: 0;--n-padding-multiple-bottom: 0;--n-placeholder-color: #A4A6B3;--n-placeholder-color-disabled: rgba(255, 255, 255, 0.28);--n-text-color: #A4A6B3;--n-text-color-disabled: rgba(255, 255, 255, 0.38);--n-arrow-color: rgba(255, 255, 255, 0.38);--n-arrow-color-disabled: rgba(255, 255, 255, 0.28);--n-loading-color: #FFA826;--n-color-active-warning: rgba(242, 201, 125, 0.1);--n-box-shadow-focus-warning: 0 0 8px 0 rgba(242, 201, 125, 0.4);--n-box-shadow-active-warning: 0 0 8px 0 rgba(242, 201, 125, 0.4);--n-box-shadow-hover-warning: none;--n-border-warning: 1px solid #f2c97d;--n-border-focus-warning: 1px solid #f5d599;--n-border-hover-warning: 1px solid #f5d599;--n-border-active-warning: 1px solid #f2c97d;--n-color-active-error: rgba(232, 128, 128, 0.1);--n-box-shadow-focus-error: 0 0 8px 0 rgba(232, 128, 128, 0.4);--n-box-shadow-active-error: 0 0 8px 0 rgba(232, 128, 128, 0.4);--n-box-shadow-hover-error: none;--n-border-error: 1px solid #e88080;--n-border-focus-error: 1px solid #e98b8b;--n-border-hover-error: 1px solid #e98b8b;--n-border-active-error: 1px solid #e88080;--n-clear-size: 16px;--n-clear-color: rgba(255, 255, 255, 0.38);--n-clear-color-hover: rgba(255, 255, 255, 0.48);--n-clear-color-pressed: rgba(255, 255, 255, 0.3);--n-arrow-size: 16px;--n-font-weight: 400;
+}</style>
+<style cssr-id="n-base-loading">@keyframes rotator {
+
+ 0% {
+ -webkit-transform: rotate(0deg);
+ transform: rotate(0deg);
+ }
+ 100% {
+ -webkit-transform: rotate(360deg);
+ transform: rotate(360deg);
+ }
+}
+
+.n-base-loading {
+
+ position: relative;
+ line-height: 0;
+ width: 1em;
+ height: 1em;
+ 
+}
+
+.n-base-loading .n-base-loading__transition-wrapper {
+
+ position: absolute;
+ width: 100%;
+ height: 100%;
+ 
+}
+
+.n-base-loading .n-base-loading__transition-wrapper.icon-switch-transition-enter-from, .n-base-loading .n-base-loading__transition-wrapper.icon-switch-transition-leave-to {
+  transform:  scale(0.75);
+  left: 0;
+  top: 0;
+  opacity: 0;
+}
+
+.n-base-loading .n-base-loading__transition-wrapper.icon-switch-transition-enter-to, .n-base-loading .n-base-loading__transition-wrapper.icon-switch-transition-leave-from {
+  transform: scale(1) ;
+  left: 0;
+  top: 0;
+  opacity: 1;
+}
+
+.n-base-loading .n-base-loading__transition-wrapper.icon-switch-transition-enter-active, .n-base-loading .n-base-loading__transition-wrapper.icon-switch-transition-leave-active {
+  transform-origin: center;
+  position: absolute;
+  left: 0;
+  top: 0;
+  transition: all .3s cubic-bezier(.4, 0, .2, 1) !important;
+}
+
+.n-base-loading .n-base-loading__placeholder {
+
+ position: absolute;
+ left: 50%;
+ top: 50%;
+ transform: translateX(-50%) translateY(-50%);
+ 
+}
+
+.n-base-loading .n-base-loading__placeholder.icon-switch-transition-enter-from, .n-base-loading .n-base-loading__placeholder.icon-switch-transition-leave-to {
+  transform: translateX(-50%) translateY(-50%) scale(0.75);
+  left: 50%;
+  top: 50%;
+  opacity: 0;
+}
+
+.n-base-loading .n-base-loading__placeholder.icon-switch-transition-enter-to, .n-base-loading .n-base-loading__placeholder.icon-switch-transition-leave-from {
+  transform: scale(1) translateX(-50%) translateY(-50%);
+  left: 50%;
+  top: 50%;
+  opacity: 1;
+}
+
+.n-base-loading .n-base-loading__placeholder.icon-switch-transition-enter-active, .n-base-loading .n-base-loading__placeholder.icon-switch-transition-leave-active {
+  transform-origin: center;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transition: all .3s cubic-bezier(.4, 0, .2, 1) !important;
+}
+
+.n-base-loading .n-base-loading__container {
+
+ animation: rotator 3s linear infinite both;
+ 
+}
+
+.n-base-loading .n-base-loading__container .n-base-loading__icon {
+
+ height: 1em;
+ width: 1em;
+ 
+}</style>
+<style cssr-id="n-base-clear">.n-base-clear {
+
+ flex-shrink: 0;
+ height: 1em;
+ width: 1em;
+ position: relative;
+
+}
+
+.n-base-clear > .n-base-clear__clear {
+
+ font-size: var(--n-clear-size);
+ height: 1em;
+ width: 1em;
+ cursor: pointer;
+ color: var(--n-clear-color);
+ transition: color .3s var(--n-bezier);
+ display: flex;
+ 
+}
+
+.n-base-clear > .n-base-clear__clear:hover {
+
+ color: var(--n-clear-color-hover)!important;
+ 
+}
+
+.n-base-clear > .n-base-clear__clear:active {
+
+ color: var(--n-clear-color-pressed)!important;
+ 
+}
+
+.n-base-clear > .n-base-clear__placeholder {
+
+ display: flex;
+ 
+}
+
+.n-base-clear > .n-base-clear__clear, .n-base-clear > .n-base-clear__placeholder {
+
+ position: absolute;
+ left: 50%;
+ top: 50%;
+ transform: translateX(-50%) translateY(-50%);
+ 
+}
+
+.n-base-clear > .n-base-clear__clear.icon-switch-transition-enter-from, .n-base-clear > .n-base-clear__placeholder.icon-switch-transition-enter-from, .n-base-clear > .n-base-clear__clear.icon-switch-transition-leave-to, .n-base-clear > .n-base-clear__placeholder.icon-switch-transition-leave-to {
+  transform: translateX(-50%) translateY(-50%) scale(0.75);
+  left: 50%;
+  top: 50%;
+  opacity: 0;
+}
+
+.n-base-clear > .n-base-clear__clear.icon-switch-transition-enter-to, .n-base-clear > .n-base-clear__placeholder.icon-switch-transition-enter-to, .n-base-clear > .n-base-clear__clear.icon-switch-transition-leave-from, .n-base-clear > .n-base-clear__placeholder.icon-switch-transition-leave-from {
+  transform: scale(1) translateX(-50%) translateY(-50%);
+  left: 50%;
+  top: 50%;
+  opacity: 1;
+}
+
+.n-base-clear > .n-base-clear__clear.icon-switch-transition-enter-active, .n-base-clear > .n-base-clear__placeholder.icon-switch-transition-enter-active, .n-base-clear > .n-base-clear__clear.icon-switch-transition-leave-active, .n-base-clear > .n-base-clear__placeholder.icon-switch-transition-leave-active {
+  transform-origin: center;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transition: all .3s cubic-bezier(.4, 0, .2, 1) !important;
+}</style>
+<style cssr-id="n-base-icon">.n-base-icon {
+
+ height: 1em;
+ width: 1em;
+ line-height: 1em;
+ text-align: center;
+ display: inline-block;
+ position: relative;
+ fill: currentColor;
+
+}
+
+.n-base-icon svg {
+
+ height: 1em;
+ width: 1em;
+ 
+}</style>
+<style cssr-id="__button-dark-124nuv0-lsmd-h95nbp">.__button-dark-124nuv0-lsmd-h95nbp {
+--n-bezier: cubic-bezier(.4, 0, .2, 1);--n-bezier-ease-out: cubic-bezier(0, 0, .2, 1);--n-ripple-duration: .6s;--n-opacity-disabled: 0.38;--n-wave-opacity: 0.8;--n-font-weight: 400;--n-color: #0000;--n-color-hover: #0000;--n-color-pressed: #0000;--n-color-focus: #0000;--n-color-disabled: #0000;--n-ripple-color: #B1E04A;--n-text-color: #FFFFFF;--n-text-color-hover: #FFFFFF;--n-text-color-pressed: #FFFFFF;--n-text-color-focus: #FFFFFF;--n-text-color-disabled: #FFFFFF;--n-border: none;--n-border-hover: none;--n-border-pressed: none;--n-border-focus: none;--n-border-disabled: none;--n-width: initial;--n-height: 38px;--n-font-size: 14px;--n-padding: 0 10px;--n-icon-size: 18px;--n-icon-margin: 6px;--n-border-radius: 12px;
+}</style>
+<style cssr-id="__button-dark-124nuv0-lsmd-oxuyf3">.__button-dark-124nuv0-lsmd-oxuyf3 {
+--n-bezier: cubic-bezier(.4, 0, .2, 1);--n-bezier-ease-out: cubic-bezier(0, 0, .2, 1);--n-ripple-duration: .6s;--n-opacity-disabled: 0.38;--n-wave-opacity: 0.8;--n-font-weight: 400;--n-color: #0000;--n-color-hover: #0000;--n-color-pressed: #0000;--n-color-focus: #0000;--n-color-disabled: #0000;--n-ripple-color: #30333E;--n-text-color: #AFB2BF;--n-text-color-hover: #AFB2BF;--n-text-color-pressed: #AFB2BF;--n-text-color-focus: #AFB2BF;--n-text-color-disabled: #AFB2BF;--n-border: none;--n-border-hover: none;--n-border-pressed: none;--n-border-focus: none;--n-border-disabled: none;--n-width: initial;--n-height: 38px;--n-font-size: 14px;--n-padding: 0 10px;--n-icon-size: 18px;--n-icon-margin: 6px;--n-border-radius: 12px;
+}</style>
+<link rel="stylesheet" href="/_nuxt/style.CqCCBjgd.css" crossorigin>
+<link rel="preload" href="/assets/fonts/onest/Onest-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/onest/Onest-Medium.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/onest/Onest-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/CPM7i5sS.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/BLA8XJQm.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/rDfKFMDX.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/BOkgDt97.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/BSvEG3w8.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/CcELG-J0.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/DC3MrSOO.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/Yf0SDIhq.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/BU8hdGXc.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/BqtyyEjq.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/DLhZ3Owk.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/BzV_nIk3.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/BH0lJ5wY.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/DjcynqEb.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/eY32sgeU.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/CbUxT7i4.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/DgyvgyV7.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/Bfx5O8AT.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/D4zKpMFd.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/BKs0BGsz.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/BRCqRCUk.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/Lu4ZLcOa.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/Dn-fmViB.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/CBOXreCO.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/D7IleZJ6.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/CAquCKsz.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/CI3OV0LO.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/DvZiNcd3.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/bRA06FOE.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/B63bWp3b.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/B95dGQ1P.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/0dIfRgXa.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/CdktjqUC.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/BJuEjpCI.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/DoM8mbmJ.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/BUow7XXY.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/Y45U3AZh.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/BOuypIOK.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/DoIYTnkk.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/Bc3iZv4b.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/klMpF6uT.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/CMZ1NJvM.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/vG--6YDH.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/B9cCd0HW.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/Cnt7Z9uU.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/MKzVyMxj.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/CxxdvxPK.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/jf4kH6Hg.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/DlBRiiId.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/BFDIeYcT.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/W4y_MqY8.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/CjOGbxJm.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/CwIwUd_I.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/CnZF1Jgg.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/4Jnk60Ap.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/BLWZM-7M.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/DONy_KUi.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/CjCQq2MP.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/CWu5TOES.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/Bv_KwQZK.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/BLizRBEX.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/qU5NbnML.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/DhpR5Phb.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/C8a6xX2r.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/DpQdj26d.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/C1HFIF3L.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/DyqHzJIW.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/BOlcmOWQ.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/CiZ9FNGP.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/CvUwXGVi.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/5HwK0wtZ.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/BRhHFhlA.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/Bye7_6gw.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/qsS3QKcU.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/zoN183w8.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/CV4-xoQp.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/dhGnTO-1.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/BNUncnQf.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/Cmk6kUYN.js">
+<link rel="preload" as="fetch" fetchpriority="low" crossorigin="anonymous" href="/_nuxt/builds/meta/7c1592dc-1dc3-4353-89a4-91d2a397e23e.json">
+<link rel="prefetch" as="script" crossorigin href="/_nuxt/D6D4Iowm.js">
+<link rel="prefetch" as="script" crossorigin href="/_nuxt/DQsr05d-.js">
+<link rel="prefetch" as="script" crossorigin href="/_nuxt/BsWviDY0.js">
+<link rel="prefetch" as="script" crossorigin href="/_nuxt/Cgra4Q-K.js">
+<link rel="prefetch" as="script" crossorigin href="/_nuxt/B2aRBhIc.js">
+<link rel="prefetch" as="script" crossorigin href="/_nuxt/C6P_7Wvc.js">
+<link rel="prefetch" as="script" crossorigin href="/_nuxt/C1zbDj7P.js">
+<link rel="prefetch" as="script" crossorigin href="/_nuxt/nzJNapKb.js">
+<link rel="prefetch" as="script" crossorigin href="/_nuxt/BzZ9Dlhn.js">
+<link rel="prefetch" as="script" crossorigin href="/_nuxt/DxwyyqGs.js">
+<link rel="prefetch" as="script" crossorigin href="/_nuxt/t0Ufw_JG.js">
+<link rel="prefetch" as="script" crossorigin href="/_nuxt/DE-jJ13v.js">
+<link rel="prefetch" as="script" crossorigin href="/_nuxt/DxvkHqoJ.js">
+<link rel="prefetch" as="script" crossorigin href="/_nuxt/BW9-YvVP.js">
+<link rel="prefetch" as="script" crossorigin href="/_nuxt/DT3kdvbT.js">
+<link rel="prefetch" as="script" crossorigin href="/_nuxt/tvfEU1lY.js">
+<link rel="prefetch" as="script" crossorigin href="/_nuxt/9jc6f783.js">
+<link rel="prefetch" as="script" crossorigin href="/_nuxt/BYoYAxzX.js">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#131419">
+<link rel="shortcut icon" href="/favicon.ico">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96">
+<meta name="description" content="Мечтаешь получить лучшие скины КС2 из уникального кейса История? Скорее открывай этот сундук по выгодной цене, забирай редчайший лут и побеждай на сайте ДогДроп.">
+<meta property="og:title" content="Выгодно открывай кейс История в КС2 и выигрывай | DogDrop">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DogDrop">
+<meta property="og:url" content="https://dogdrop.io/ru/case/history">
+<meta property="og:image" content="https://dogdrop.io/_ipx/f_webp&w_320&fit_inside/https://dogdrop.io/cdn/public/boxes/box-c1edd2c7-4eb3-4560-9776-046260f68e9d.png">
+<meta property="og:description" content="Мечтаешь получить лучшие скины КС2 из уникального кейса История? Скорее открывай этот сундук по выгодной цене, забирай редчайший лут и побеждай на сайте ДогДроп.">
+<link rel="canonical" href="https://dogdrop.io/ru/case/history" data-hid="canonical">
+<link rel="alternate" hreflang="en" href="https://dogdrop.io/en/case/history" data-hid="hreflang-en">
+<link rel="alternate" hreflang="ru" href="https://dogdrop.io/ru/case/history" data-hid="hreflang-ru">
+<link rel="alternate" hreflang="x-default" href="https://dogdrop.io/en/case/history" data-hid="hreflang-x-default">
+<script type="module" src="/_nuxt/CPM7i5sS.js" crossorigin></script></head><body><div id="__nuxt"><div class="n-config-provider"><!--[--><!--[--><!--[--><div class="_layoutMain_sd797_2"><aside class="_layoutSidebarMain_sd797_7"><div class="_layoutSidebar_sd797_7"><a href="/ru" class="_headerLogo_sd797_27"><img onerror="this.setAttribute(&#39;data-error&#39;, 1)" width="182" height="56" alt="Логотип" data-nuxt-img srcset="/assets/images/all/logo.svg 1x" fetchpriority="high" src="/assets/images/all/logo.svg"></a><span></span></div></aside><main class="_layoutContent_sd797_18"><div class="ui-container _container_1k9hh_2 _full_1k9hh_6 _withoutPadding_1k9hh_23"><!--[--><header class="_header_ds15u_2"><div class="_left_ds15u_10"><!----><nav class="_navigation_3kh7j_2"><!--[--><a href="/ru" class="_link_7zooj_2 _linkFull_7zooj_6 _navigationItem_3kh7j_15"><button class="__button-dark-124nuv0-lsmd-uvl01z n-button n-button--default-type n-button--small-type _button_1e6ax_2 _primaryButton_1e6ax_69 _buttonNav_3kh7j_10" tabindex="0" type="button" style="--7adddbe4:transparent;--426821df:2px;--0358dfce:transparent;--033c6b6a:transparent;--3c076634:transparent;--7a1c34ce:transparent;--7acd31e6:transparent;--bdc47aac:transparent;--37667482:transparent;--5b8b07b0:transparent;--73fb5b64:transparent;--03d44012:auto;"><!----><!----><span class="n-button__content"><template><!----></template><!----><div class="_buttonContent_1e6ax_119"><!--[--><!--[--><!--[--><span class="_iconPlaceholder_15eh8_32" style="width:22px;height:22px;"></span><!--]--><span class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textLeft_6d7is_48 _textBold_6d7is_56 _textH4_6d7is_28 _textUppercase_6d7is_68" style="--68ccb498:#A4A6B3;"><!--[-->Кейсы<!--]--></span><!----><!--]--><!--]--></div><!----></span><div aria-hidden="true" class="n-base-wave"></div><!----><!----></button></a><a href="/ru/upgrade" class="_link_7zooj_2 _linkFull_7zooj_6 _navigationItem_3kh7j_15"><button class="__button-dark-124nuv0-lsmd-uvl01z n-button n-button--default-type n-button--small-type _button_1e6ax_2 _primaryButton_1e6ax_69 _buttonNav_3kh7j_10" tabindex="0" type="button" style="--7adddbe4:transparent;--426821df:2px;--0358dfce:transparent;--033c6b6a:transparent;--3c076634:transparent;--7a1c34ce:transparent;--7acd31e6:transparent;--bdc47aac:transparent;--37667482:transparent;--5b8b07b0:transparent;--73fb5b64:transparent;--03d44012:auto;"><!----><!----><span class="n-button__content"><template><!----></template><!----><div class="_buttonContent_1e6ax_119"><!--[--><!--[--><!--[--><span class="_iconPlaceholder_15eh8_32" style="width:22px;height:22px;"></span><!--]--><span class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textLeft_6d7is_48 _textBold_6d7is_56 _textH4_6d7is_28 _textUppercase_6d7is_68" style="--68ccb498:#A4A6B3;"><!--[-->Апгрейд<!--]--></span><!----><!--]--><!--]--></div><!----></span><div aria-hidden="true" class="n-base-wave"></div><!----><!----></button></a><a href="/ru/digging" class="_link_7zooj_2 _linkFull_7zooj_6 _navigationItem_3kh7j_15"><button class="__button-dark-124nuv0-lsmd-uvl01z n-button n-button--default-type n-button--small-type _button_1e6ax_2 _primaryButton_1e6ax_69 _buttonNav_3kh7j_10" tabindex="0" type="button" style="--7adddbe4:transparent;--426821df:2px;--0358dfce:transparent;--033c6b6a:transparent;--3c076634:transparent;--7a1c34ce:transparent;--7acd31e6:transparent;--bdc47aac:transparent;--37667482:transparent;--5b8b07b0:transparent;--73fb5b64:transparent;--03d44012:auto;"><!----><!----><span class="n-button__content"><template><!----></template><!----><div class="_buttonContent_1e6ax_119"><!--[--><!--[--><!--[--><span class="_iconPlaceholder_15eh8_32" style="width:22px;height:22px;"></span><!--]--><span class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textLeft_6d7is_48 _textBold_6d7is_56 _textH4_6d7is_28 _textUppercase_6d7is_68" style="--68ccb498:#A4A6B3;"><!--[-->Раскопки<!--]--></span><!----><!--]--><!--]--></div><!----></span><div aria-hidden="true" class="n-base-wave"></div><!----><!----></button></a><a href="/ru/bonus" class="_link_7zooj_2 _linkFull_7zooj_6 _navigationItem_3kh7j_15"><button class="__button-dark-124nuv0-lsmd-uvl01z n-button n-button--default-type n-button--small-type _button_1e6ax_2 _primaryButton_1e6ax_69 _buttonNav_3kh7j_10" tabindex="0" type="button" style="--7adddbe4:transparent;--426821df:2px;--0358dfce:transparent;--033c6b6a:transparent;--3c076634:transparent;--7a1c34ce:transparent;--7acd31e6:transparent;--bdc47aac:transparent;--37667482:transparent;--5b8b07b0:transparent;--73fb5b64:transparent;--03d44012:auto;"><!----><!----><span class="n-button__content"><template><!----></template><!----><div class="_buttonContent_1e6ax_119"><!--[--><!--[--><!--[--><span class="_iconPlaceholder_15eh8_32" style="width:22px;height:22px;"></span><!--]--><span class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textLeft_6d7is_48 _textBold_6d7is_56 _textH4_6d7is_28 _textUppercase_6d7is_68" style="--68ccb498:#A4A6B3;"><!--[-->Бонусы<!--]--></span><span class="_newBadge_98hle_2"><span class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textLeft_6d7is_48 _textBold_6d7is_56 _textH5_6d7is_32 _textUppercase_6d7is_68 _text_98hle_12" style="--68ccb498:#21232A;"><!--[-->New<!--]--></span></span><!--]--><!--]--></div><!----></span><div aria-hidden="true" class="n-base-wave"></div><!----><!----></button></a><!--]--><a href="/ru/calendar" class="_link_7zooj_2 _linkFull_7zooj_6 _navigationItem_3kh7j_15 _calendar_3kh7j_15"><button class="__button-dark-124nuv0-lsmd-uvl01z n-button n-button--default-type n-button--small-type _button_1e6ax_2 _primaryButton_1e6ax_69 _buttonNav_3kh7j_10" tabindex="0" type="button" style="--7adddbe4:transparent;--426821df:2px;--0358dfce:transparent;--033c6b6a:transparent;--3c076634:transparent;--7a1c34ce:transparent;--7acd31e6:transparent;--bdc47aac:transparent;--37667482:transparent;--5b8b07b0:transparent;--73fb5b64:transparent;--03d44012:auto;"><!----><!----><span class="n-button__content"><template><!----></template><!----><div class="_buttonContent_1e6ax_119"><!--[--><!--[--><!--[--><span class="_iconPlaceholder_15eh8_32" style="width:28px;height:28px;"></span><!--]--><div class="_calendarInfo_3kh7j_31"><span class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textLeft_6d7is_48 _textBold_6d7is_56 _textH4_6d7is_28 _textUppercase_6d7is_68" style="--68ccb498:#FFFFFF;"><!--[-->Календарь<!--]--></span><span></span></div><!--]--><!--]--></div><!----></span><div aria-hidden="true" class="n-base-wave"></div><!----><!----></button></a></nav></div><!--[--><div class="n-skeleton _rightBlockSkeleton_ds15u_169" style="display:;vertical-align:;border-radius:;animation:;--n-bezier:cubic-bezier(.4, 0, .2, 1);--n-color-start:rgba(255, 255, 255, 0.12);--n-color-end:rgba(255, 255, 255, 0.18);"></div><!--]--><!----></header><!--]--></div><div class="_layoutContentInner_sd797_23"><div class="ui-container _container_1k9hh_2 _big_1k9hh_10"><!--[--><!--[--><div class="_casePageWrapper_onytg_2"><div class="_caseHeader_1w5hh_2" style="--47c0e736:#B1E04A;"><div class="_side_1w5hh_27 _cellStart_1w5hh_7"><a href="/ru" class="_link_7zooj_2 _linkFull_7zooj_6"><button class="__button-dark-124nuv0-lsmd-oxuyf3 n-button n-button--default-type n-button--small-type _button_1e6ax_2 _textToLeft_1e6ax_123 _withTextShadows_1e6ax_83 _withShadows_1e6ax_59" tabindex="0" type="button" style="--7adddbe4:#30333E;--426821df:4px;--0358dfce:#30333E;--033c6b6a:#30333E;--3c076634:#30333E;--7a1c34ce:#21232A;--7acd31e6:initial;--bdc47aac:#30333E;--37667482:#21232A;--5b8b07b0:#3B3F4D;--73fb5b64:#3B3F4D;--03d44012:auto;"><!----><!----><span class="n-button__content"><template><!----></template><div class="_sideWrapper_1e6ax_148"><!--[--><div class="_iconWrapper_7zooj_18"><!--[--><!--[--><span class="_iconPlaceholder_15eh8_32" style="width:10px;height:10px;"></span><!--]--><!--]--></div><!--]--></div><div class="_buttonContent_1e6ax_119"><!--[--><!--[--><p class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textLeft_6d7is_48 _textSemiBold_6d7is_60 _textH4_6d7is_28" style="--68ccb498:#AFB2BF;"><!--[-->Главная<!--]--></p><!--]--><!--]--></div><!----></span><div aria-hidden="true" class="n-base-wave"></div><!----><!----></button></a></div><div class="_headerTitleWrap_1w5hh_15"><h1 class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textCenter_6d7is_40 _textExtraBold_6d7is_52 _textH2_6d7is_20 _textTruncate_6d7is_72 _headerTitle_1w5hh_15" style="--68ccb498:#FFFFFF;"><!--[-->История<!--]--></h1></div><div class="_side_1w5hh_27 _right_1w5hh_30 _cellEnd_1w5hh_23"><!--[--><!--]--><span></span><button class="__button-dark-124nuv0-lsmd-h95nbp n-button n-button--default-type n-button--small-type n-button--disabled _button_1e6ax_2 _textToLeft_1e6ax_123 _withTextShadows_1e6ax_83 _withShadows_1e6ax_59" tabindex="-1" type="button" style="--7adddbe4:#B1E04A;--426821df:2px;--0358dfce:#B1E04A;--033c6b6a:#B1E04A;--3c076634:#B1E04A;--7a1c34ce:#4F5E2D;--7acd31e6:#697D3B;--bdc47aac:#B1E04A;--37667482:#4F5E2D;--5b8b07b0:#D9FF86;--73fb5b64:#D9FF86;--03d44012:auto;" disabled><!----><!----><span class="n-button__content"><template><!----></template><div class="_sideWrapper_1e6ax_148"><!--[--><!--[--><span class="_iconPlaceholder_15eh8_32" style="width:20px;height:20px;"></span><!--]--><!--]--></div><div class="_buttonContent_1e6ax_119"><!--[--><!----><p class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textLeft_6d7is_48 _textSemiBold_6d7is_60 _textH4_6d7is_28" style="--68ccb498:#FFFFFF;"><!--[-->Промокод<!--]--></p><!--]--></div><!----></span><div aria-hidden="true" class="n-base-wave"></div><!----><!----></button></div><!----></div><div class="_caseRoulette_n1h32_2"><div class=""><div class="_horizontalMain_n1h32_6"><span></span></div></div><!--[--><div class="_skeletonState_jgua7_2"><div class="_grid_jgua7_7"><div class="_side_jgua7_12"><!--[--><div class="n-skeleton _variant_jgua7_27" style="display:;vertical-align:;border-radius:;animation:;--n-bezier:cubic-bezier(.4, 0, .2, 1);--n-color-start:rgba(255, 255, 255, 0.12);--n-color-end:rgba(255, 255, 255, 0.18);"></div><div class="n-skeleton _variant_jgua7_27" style="display:;vertical-align:;border-radius:;animation:;--n-bezier:cubic-bezier(.4, 0, .2, 1);--n-color-start:rgba(255, 255, 255, 0.12);--n-color-end:rgba(255, 255, 255, 0.18);"></div><div class="n-skeleton _variant_jgua7_27" style="display:;vertical-align:;border-radius:;animation:;--n-bezier:cubic-bezier(.4, 0, .2, 1);--n-color-start:rgba(255, 255, 255, 0.12);--n-color-end:rgba(255, 255, 255, 0.18);"></div><div class="n-skeleton _variant_jgua7_27" style="display:;vertical-align:;border-radius:;animation:;--n-bezier:cubic-bezier(.4, 0, .2, 1);--n-color-start:rgba(255, 255, 255, 0.12);--n-color-end:rgba(255, 255, 255, 0.18);"></div><div class="n-skeleton _variant_jgua7_27" style="display:;vertical-align:;border-radius:;animation:;--n-bezier:cubic-bezier(.4, 0, .2, 1);--n-color-start:rgba(255, 255, 255, 0.12);--n-color-end:rgba(255, 255, 255, 0.18);"></div><!--]--></div><div class="_center_jgua7_22"><div class="n-skeleton _main_jgua7_32" style="display:;vertical-align:;border-radius:;animation:;--n-bezier:cubic-bezier(.4, 0, .2, 1);--n-color-start:rgba(255, 255, 255, 0.12);--n-color-end:rgba(255, 255, 255, 0.18);"></div></div><div class="_side_jgua7_12 _right_jgua7_16"><div class="n-skeleton _fast_jgua7_37" style="display:;vertical-align:;border-radius:;animation:;--n-bezier:cubic-bezier(.4, 0, .2, 1);--n-color-start:rgba(255, 255, 255, 0.12);--n-color-end:rgba(255, 255, 255, 0.18);"></div></div></div></div><!--]--></div><div class="_caseAllSkins_1tpo6_2"><div class="_header_1tpo6_6"><div class="_side_1tpo6_15"><div class="_info_1tpo6_23"><!--[--><span class="_iconPlaceholder_15eh8_32" style="width:30px;height:30px;"></span><!--]--><div class="_infoContent_1tpo6_27"><p class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textLeft_6d7is_48 _textBold_6d7is_56 _textH3_6d7is_24" style="--68ccb498:#FFFFFF;"><!--[-->4 964<!--]--></p><p class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textLeft_6d7is_48 _textRegular_6d7is_64 _textH4_6d7is_28" style="--68ccb498:#A4A6B3;"><!--[-->открытия<!--]--></p></div></div></div><div class="_main_1tpo6_11"><p class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textCenter_6d7is_40 _textExtraBold_6d7is_52 _textH1_6d7is_16 _textUppercase_6d7is_68" style="--68ccb498:#FFFFFF;"><!--[-->Содержимое кейса<!--]--></p></div><div class="_side_1tpo6_15 _right_1tpo6_18"><div class="_info_1tpo6_23"><!--[--><span class="_iconPlaceholder_15eh8_32" style="width:30px;height:30px;"></span><!--]--><div class="_infoContent_1tpo6_27"><p class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textLeft_6d7is_48 _textBold_6d7is_56 _textH3_6d7is_24" style="--68ccb498:#FFFFFF;"><!--[-->21<!--]--></p><p class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textLeft_6d7is_48 _textRegular_6d7is_64 _textH4_6d7is_28" style="--68ccb498:#A4A6B3;"><!--[-->скин<!--]--></p></div></div></div></div><div class="_list_1tpo6_31"><!--[--><div class="_cardWrapper_1tpo6_36"><div class="ui-skin-card _caseSkinCard_1tpo6_45 _skinCard_149wp_2 _hoverEnabled_149wp_37" style="--114b6c3c:linear-gradient(180deg, #212636 0%, #405177 100%);"><div class="_header_149wp_65"><div class="_headerLeft_149wp_72"><!----><!----><!----></div><!--[--><!----><!--]--></div><div class="_picture_149wp_38"><!----><span class="_picturePlaceholder_149wp_96 _picturePlaceholderStatic_149wp_107" aria-hidden="true"></span><img onerror="this.setAttribute(&#39;data-error&#39;, 1)" width="200" height="133" data-nuxt-img srcset="/_ipx/fit_inside&amp;q_80&amp;f_webp&amp;s_200x133/https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwiYbf7jJk4ve9YJt5If6sA2KUyPt7_rBqHHnhzEh-tzuAzt-vJ3KRbQ8iCpB3RuAMsRLsloeyMujg71TYjoNbjXKpJEJ03hs 1x, /_ipx/fit_inside&amp;q_80&amp;f_webp&amp;s_400x266/https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwiYbf7jJk4ve9YJt5If6sA2KUyPt7_rBqHHnhzEh-tzuAzt-vJ3KRbQ8iCpB3RuAMsRLsloeyMujg71TYjoNbjXKpJEJ03hs 2x" class="_pictureImage_149wp_38" src="/_ipx/fit_inside&amp;q_80&amp;f_webp&amp;s_200x133/https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwiYbf7jJk4ve9YJt5If6sA2KUyPt7_rBqHHnhzEh-tzuAzt-vJ3KRbQ8iCpB3RuAMsRLsloeyMujg71TYjoNbjXKpJEJ03hs"></div><div class="_info_149wp_27"><div class="_infoIntro_149wp_31 skin-card-info-intro"><p class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textCenter_6d7is_40 _textRegular_6d7is_64 _textH4_6d7is_28 _textTruncate_6d7is_72 _skinName_149wp_61" style="--68ccb498:#FFFFFF;"><!--[-->AWP<!--]--></p><p class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textCenter_6d7is_40 _textSemiBold_6d7is_60 _textH4_6d7is_28 _textTruncate_6d7is_72" style="--68ccb498:#FFFFFF;"><!--[-->Африканская сетка<!--]--></p></div><!----></div></div></div><div class="_cardWrapper_1tpo6_36"><div class="ui-skin-card _caseSkinCard_1tpo6_45 _skinCard_149wp_2 _hoverEnabled_149wp_37" style="--114b6c3c:linear-gradient(180deg, #382023 0%, #964040 100%);"><div class="_header_149wp_65"><div class="_headerLeft_149wp_72"><!----><!----><!----></div><!--[--><!----><!--]--></div><div class="_picture_149wp_38"><!----><span class="_picturePlaceholder_149wp_96 _picturePlaceholderStatic_149wp_107" aria-hidden="true"></span><img onerror="this.setAttribute(&#39;data-error&#39;, 1)" width="200" height="133" data-nuxt-img srcset="/_ipx/fit_inside&amp;q_80&amp;f_webp&amp;s_200x133/https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwiYbf_C9k4_upYLBjKf6UMWaH0dF6ueZhW2frwU1_sW2EmNyvc32RZwMpCpcjQ-EJ4xbtmt3gYezk4wzb3tpAy3mrkGoXubsGIfVN 1x, /_ipx/fit_inside&amp;q_80&amp;f_webp&amp;s_400x266/https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwiYbf_C9k4_upYLBjKf6UMWaH0dF6ueZhW2frwU1_sW2EmNyvc32RZwMpCpcjQ-EJ4xbtmt3gYezk4wzb3tpAy3mrkGoXubsGIfVN 2x" class="_pictureImage_149wp_38" src="/_ipx/fit_inside&amp;q_80&amp;f_webp&amp;s_200x133/https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwiYbf_C9k4_upYLBjKf6UMWaH0dF6ueZhW2frwU1_sW2EmNyvc32RZwMpCpcjQ-EJ4xbtmt3gYezk4wzb3tpAy3mrkGoXubsGIfVN"></div><div class="_info_149wp_27"><div class="_infoIntro_149wp_31 skin-card-info-intro"><p class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textCenter_6d7is_40 _textRegular_6d7is_64 _textH4_6d7is_28 _textTruncate_6d7is_72 _skinName_149wp_61" style="--68ccb498:#FFFFFF;"><!--[-->AWP<!--]--></p><p class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textCenter_6d7is_40 _textSemiBold_6d7is_60 _textH4_6d7is_28 _textTruncate_6d7is_72" style="--68ccb498:#FFFFFF;"><!--[-->Удар молнии<!--]--></p></div><!----></div></div></div><div class="_cardWrapper_1tpo6_36"><div class="ui-skin-card _caseSkinCard_1tpo6_45 _skinCard_149wp_2 _hoverEnabled_149wp_37" style="--114b6c3c:linear-gradient(180deg, #382023 0%, #964040 100%);"><div class="_header_149wp_65"><div class="_headerLeft_149wp_72"><!----><!----><!----></div><!--[--><!----><!--]--></div><div class="_picture_149wp_38"><!----><span class="_picturePlaceholder_149wp_96 _picturePlaceholderStatic_149wp_107" aria-hidden="true"></span><img onerror="this.setAttribute(&#39;data-error&#39;, 1)" width="200" height="133" data-nuxt-img srcset="/_ipx/fit_inside&amp;q_80&amp;f_webp&amp;s_200x133/https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwi5Hf_jdk7vynZaFSIeWUMWqVxedjva9tF3vrzU534GuDmIuucHiXPAN2X5YmFOZeuxDumtThZbm25wyLjYtB02yg2e7GeIHp 1x, /_ipx/fit_inside&amp;q_80&amp;f_webp&amp;s_400x266/https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwi5Hf_jdk7vynZaFSIeWUMWqVxedjva9tF3vrzU534GuDmIuucHiXPAN2X5YmFOZeuxDumtThZbm25wyLjYtB02yg2e7GeIHp 2x" class="_pictureImage_149wp_38" src="/_ipx/fit_inside&amp;q_80&amp;f_webp&amp;s_200x133/https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwi5Hf_jdk7vynZaFSIeWUMWqVxedjva9tF3vrzU534GuDmIuucHiXPAN2X5YmFOZeuxDumtThZbm25wyLjYtB02yg2e7GeIHp"></div><div class="_info_149wp_27"><div class="_infoIntro_149wp_31 skin-card-info-intro"><p class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textCenter_6d7is_40 _textRegular_6d7is_64 _textH4_6d7is_28 _textTruncate_6d7is_72 _skinName_149wp_61" style="--68ccb498:#FFFFFF;"><!--[-->AUG<!--]--></p><p class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textCenter_6d7is_40 _textSemiBold_6d7is_60 _textH4_6d7is_28 _textTruncate_6d7is_72" style="--68ccb498:#FFFFFF;"><!--[-->Акихабара<!--]--></p></div><!----></div></div></div><div class="_cardWrapper_1tpo6_36"><div class="ui-skin-card _caseSkinCard_1tpo6_45 _skinCard_149wp_2 _hoverEnabled_149wp_37" style="--114b6c3c:linear-gradient(180deg, #382023 0%, #964040 100%);"><div class="_header_149wp_65"><div class="_headerLeft_149wp_72"><!----><!----><!----></div><!--[--><!----><!--]--></div><div class="_picture_149wp_38"><!----><span class="_picturePlaceholder_149wp_96 _picturePlaceholderStatic_149wp_107" aria-hidden="true"></span><img onerror="this.setAttribute(&#39;data-error&#39;, 1)" width="200" height="133" data-nuxt-img srcset="/_ipx/fit_inside&amp;q_80&amp;f_webp&amp;s_200x133/https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwlcK3wiFO0POlPPNSMuWRDGKC_uJ_t-l9AXCxxEh14zjTztivci2ePQZ2W8NzTecD4BKwloLiYeqxtAOIj9gUyyngznQeF7I6QE8 1x, /_ipx/fit_inside&amp;q_80&amp;f_webp&amp;s_400x266/https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwlcK3wiFO0POlPPNSMuWRDGKC_uJ_t-l9AXCxxEh14zjTztivci2ePQZ2W8NzTecD4BKwloLiYeqxtAOIj9gUyyngznQeF7I6QE8 2x" class="_pictureImage_149wp_38" src="/_ipx/fit_inside&amp;q_80&amp;f_webp&amp;s_200x133/https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwlcK3wiFO0POlPPNSMuWRDGKC_uJ_t-l9AXCxxEh14zjTztivci2ePQZ2W8NzTecD4BKwloLiYeqxtAOIj9gUyyngznQeF7I6QE8"></div><div class="_info_149wp_27"><div class="_infoIntro_149wp_31 skin-card-info-intro"><p class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textCenter_6d7is_40 _textRegular_6d7is_64 _textH4_6d7is_28 _textTruncate_6d7is_72 _skinName_149wp_61" style="--68ccb498:#FFFFFF;"><!--[-->AK-47<!--]--></p><p class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textCenter_6d7is_40 _textSemiBold_6d7is_60 _textH4_6d7is_28 _textTruncate_6d7is_72" style="--68ccb498:#FFFFFF;"><!--[-->Вулкан<!--]--></p></div><!----></div></div></div><div class="_cardWrapper_1tpo6_36"><div class="ui-skin-card _caseSkinCard_1tpo6_45 _skinCard_149wp_2 _hoverEnabled_149wp_37" style="--114b6c3c:linear-gradient(180deg, #382023 0%, #964040 100%);"><div class="_header_149wp_65"><div class="_headerLeft_149wp_72"><!----><!----><!----></div><!--[--><!----><!--]--></div><div class="_picture_149wp_38"><!----><span class="_picturePlaceholder_149wp_96 _picturePlaceholderStatic_149wp_107" aria-hidden="true"></span><img onerror="this.setAttribute(&#39;data-error&#39;, 1)" width="200" height="133" data-nuxt-img srcset="/_ipx/fit_inside&amp;q_80&amp;f_webp&amp;s_200x133/https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwlcK3wiFO0PSneqF-JeKDC2mE_u995LZWTTuygxIYuziEjJa3cniSPQVxDcZ2ReNZtBOwkIHvPr_l4lTWitgRzyqqiHkcvC9s5rtRVb1lpPPqTLzIAg 1x, /_ipx/fit_inside&amp;q_80&amp;f_webp&amp;s_400x266/https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwlcK3wiFO0PSneqF-JeKDC2mE_u995LZWTTuygxIYuziEjJa3cniSPQVxDcZ2ReNZtBOwkIHvPr_l4lTWitgRzyqqiHkcvC9s5rtRVb1lpPPqTLzIAg 2x" class="_pictureImage_149wp_38" src="/_ipx/fit_inside&amp;q_80&amp;f_webp&amp;s_200x133/https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwlcK3wiFO0PSneqF-JeKDC2mE_u995LZWTTuygxIYuziEjJa3cniSPQVxDcZ2ReNZtBOwkIHvPr_l4lTWitgRzyqqiHkcvC9s5rtRVb1lpPPqTLzIAg"></div><div class="_info_149wp_27"><div class="_infoIntro_149wp_31 skin-card-info-intro"><p class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textCenter_6d7is_40 _textRegular_6d7is_64 _textH4_6d7is_28 _textTruncate_6d7is_72 _skinName_149wp_61" style="--68ccb498:#FFFFFF;"><!--[-->AK-47<!--]--></p><p class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textCenter_6d7is_40 _textSemiBold_6d7is_60 _textH4_6d7is_28 _textTruncate_6d7is_72" style="--68ccb498:#FFFFFF;"><!--[-->Огненный змей<!--]--></p></div><!----></div></div></div><div class="_cardWrapper_1tpo6_36"><div class="ui-skin-card _caseSkinCard_1tpo6_45 _skinCard_149wp_2 _hoverEnabled_149wp_37" style="--114b6c3c:linear-gradient(180deg, #382023 0%, #964040 100%);"><div class="_header_149wp_65"><div class="_headerLeft_149wp_72"><!----><!----><!----></div><!--[--><!----><!--]--></div><div class="_picture_149wp_38"><!----><span class="_picturePlaceholder_149wp_96 _picturePlaceholderStatic_149wp_107" aria-hidden="true"></span><img onerror="this.setAttribute(&#39;data-error&#39;, 1)" width="200" height="133" data-nuxt-img srcset="/_ipx/fit_inside&amp;q_80&amp;f_webp&amp;s_200x133/https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwiYbf_CNk7uW-V6JsJPWsAm6Xyfo45-c5GXDnwB534DuEwtuoIHOfaAYiAsYjF-QItUaxmoC0MO_h5ALcjJUFk3sEzfdk4w 1x, /_ipx/fit_inside&amp;q_80&amp;f_webp&amp;s_400x266/https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwiYbf_CNk7uW-V6JsJPWsAm6Xyfo45-c5GXDnwB534DuEwtuoIHOfaAYiAsYjF-QItUaxmoC0MO_h5ALcjJUFk3sEzfdk4w 2x" class="_pictureImage_149wp_38" src="/_ipx/fit_inside&amp;q_80&amp;f_webp&amp;s_200x133/https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwiYbf_CNk7uW-V6JsJPWsAm6Xyfo45-c5GXDnwB534DuEwtuoIHOfaAYiAsYjF-QItUaxmoC0MO_h5ALcjJUFk3sEzfdk4w"></div><div class="_info_149wp_27"><div class="_infoIntro_149wp_31 skin-card-info-intro"><p class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textCenter_6d7is_40 _textRegular_6d7is_64 _textH4_6d7is_28 _textTruncate_6d7is_72 _skinName_149wp_61" style="--68ccb498:#FFFFFF;"><!--[-->AWP<!--]--></p><p class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textCenter_6d7is_40 _textSemiBold_6d7is_60 _textH4_6d7is_28 _textTruncate_6d7is_72" style="--68ccb498:#FFFFFF;"><!--[-->Градиент<!--]--></p></div><!----></div></div></div><div class="_cardWrapper_1tpo6_36"><div class="ui-skin-card _caseSkinCard_1tpo6_45 _skinCard_149wp_2 _hoverEnabled_149wp_37" style="--114b6c3c:linear-gradient(180deg, #382023 0%, #964040 100%);"><div class="_header_149wp_65"><div class="_headerLeft_149wp_72"><!----><!----><!----></div><!--[--><!----><!--]--></div><div class="_picture_149wp_38"><!----><span class="_picturePlaceholder_149wp_96 _picturePlaceholderStatic_149wp_107" aria-hidden="true"></span><img onerror="this.setAttribute(&#39;data-error&#39;, 1)" width="200" height="133" data-nuxt-img srcset="/_ipx/fit_inside&amp;q_80&amp;f_webp&amp;s_200x133/https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL8ypexwjFS4_ega6F_H_OGMWrEwL9Jo-9oRCyMmBgjuiiI1Nf4d3-SaA91XsQjQrRbsBW_ktK0ZL_msQWP3YxNyCr7hntN7n044LscEf1yz2S0J9E 1x, /_ipx/fit_inside&amp;q_80&amp;f_webp&amp;s_400x266/https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL8ypexwjFS4_ega6F_H_OGMWrEwL9Jo-9oRCyMmBgjuiiI1Nf4d3-SaA91XsQjQrRbsBW_ktK0ZL_msQWP3YxNyCr7hntN7n044LscEf1yz2S0J9E 2x" class="_pictureImage_149wp_38" src="/_ipx/fit_inside&amp;q_80&amp;f_webp&amp;s_200x133/https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL8ypexwjFS4_ega6F_H_OGMWrEwL9Jo-9oRCyMmBgjuiiI1Nf4d3-SaA91XsQjQrRbsBW_ktK0ZL_msQWP3YxNyCr7hntN7n044LscEf1yz2S0J9E"></div><div class="_info_149wp_27"><div class="_infoIntro_149wp_31 skin-card-info-intro"><p class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textCenter_6d7is_40 _textRegular_6d7is_64 _textH4_6d7is_28 _textTruncate_6d7is_72 _skinName_149wp_61" style="--68ccb498:#FFFFFF;"><!--[-->M4A1-S<!--]--></p><p class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textCenter_6d7is_40 _textSemiBold_6d7is_60 _textH4_6d7is_28 _textTruncate_6d7is_72" style="--68ccb498:#FFFFFF;"><!--[-->Добро пожаловать в джунгли<!--]--></p></div><!----></div></div></div><div class="_cardWrapper_1tpo6_36"><div class="ui-skin-card _caseSkinCard_1tpo6_45 _skinCard_149wp_2 _hoverEnabled_149wp_37" style="--114b6c3c:linear-gradient(180deg, #382023 0%, #964040 100%);"><div class="_header_149wp_65"><div class="_headerLeft_149wp_72"><!----><!----><!----></div><!--[--><!----><!--]--></div><div class="_picture_149wp_38"><!----><span class="_picturePlaceholder_149wp_96 _picturePlaceholderStatic_149wp_107" aria-hidden="true"></span><img onerror="this.setAttribute(&#39;data-error&#39;, 1)" width="200" height="133" data-nuxt-img srcset="/_ipx/fit_inside&amp;q_80&amp;f_webp&amp;s_200x133/https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwlcK3wiVI0POlPPNSJ_-fCliR0-90tfJ4WiyMnRgmpSTLwt-tJ3mTaFMjXJp3TOBb5BHpwIbmYuLk5wbbj99DzHn4ii1Buns95_FCD_QgH1PjwA 1x, /_ipx/fit_inside&amp;q_80&amp;f_webp&amp;s_400x266/https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwlcK3wiVI0POlPPNSJ_-fCliR0-90tfJ4WiyMnRgmpSTLwt-tJ3mTaFMjXJp3TOBb5BHpwIbmYuLk5wbbj99DzHn4ii1Buns95_FCD_QgH1PjwA 2x" class="_pictureImage_149wp_38" src="/_ipx/fit_inside&amp;q_80&amp;f_webp&amp;s_200x133/https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwlcK3wiVI0POlPPNSJ_-fCliR0-90tfJ4WiyMnRgmpSTLwt-tJ3mTaFMjXJp3TOBb5BHpwIbmYuLk5wbbj99DzHn4ii1Buns95_FCD_QgH1PjwA"></div><div class="_info_149wp_27"><div class="_infoIntro_149wp_31 skin-card-info-intro"><p class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textCenter_6d7is_40 _textRegular_6d7is_64 _textH4_6d7is_28 _textTruncate_6d7is_72 _skinName_149wp_61" style="--68ccb498:#FFFFFF;"><!--[-->AK-47<!--]--></p><p class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textCenter_6d7is_40 _textSemiBold_6d7is_60 _textH4_6d7is_28 _textTruncate_6d7is_72" style="--68ccb498:#FFFFFF;"><!--[-->Золотая арабеска<!--]--></p></div><!----></div></div></div><div class="_cardWrapper_1tpo6_36"><div class="ui-skin-card _caseSkinCard_1tpo6_45 _skinCard_149wp_2 _hoverEnabled_149wp_37" style="--114b6c3c:linear-gradient(180deg, #382023 0%, #964040 100%);"><div class="_header_149wp_65"><div class="_headerLeft_149wp_72"><!----><!----><!----></div><!--[--><!----><!--]--></div><div class="_picture_149wp_38"><!----><span class="_picturePlaceholder_149wp_96 _picturePlaceholderStatic_149wp_107" aria-hidden="true"></span><img onerror="this.setAttribute(&#39;data-error&#39;, 1)" width="200" height="133" data-nuxt-img srcset="/_ipx/fit_inside&amp;q_80&amp;f_webp&amp;s_200x133/https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwiYbf-jFk7uW-V6x0JOKSMWqVxedjva86Fy_hzEsh4m3XmYr4IyrBPAAjCMR3E-8P4RftlYbgYrzn4wHegt1H02yg2UX7uTC- 1x, /_ipx/fit_inside&amp;q_80&amp;f_webp&amp;s_400x266/https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwiYbf-jFk7uW-V6x0JOKSMWqVxedjva86Fy_hzEsh4m3XmYr4IyrBPAAjCMR3E-8P4RftlYbgYrzn4wHegt1H02yg2UX7uTC- 2x" class="_pictureImage_149wp_38" src="/_ipx/fit_inside&amp;q_80&amp;f_webp&amp;s_200x133/https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwiYbf-jFk7uW-V6x0JOKSMWqVxedjva86Fy_hzEsh4m3XmYr4IyrBPAAjCMR3E-8P4RftlYbgYrzn4wHegt1H02yg2UX7uTC-"></div><div class="_info_149wp_27"><div class="_infoIntro_149wp_31 skin-card-info-intro"><p class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textCenter_6d7is_40 _textRegular_6d7is_64 _textH4_6d7is_28 _textTruncate_6d7is_72 _skinName_149wp_61" style="--68ccb498:#FFFFFF;"><!--[-->AWP<!--]--></p><p class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textCenter_6d7is_40 _textSemiBold_6d7is_60 _textH4_6d7is_28 _textTruncate_6d7is_72" style="--68ccb498:#FFFFFF;"><!--[-->Пустынная гидра<!--]--></p></div><!----></div></div></div><div class="_cardWrapper_1tpo6_36"><div class="ui-skin-card _caseSkinCard_1tpo6_45 _skinCard_149wp_2 _hoverEnabled_149wp_37" style="--114b6c3c:linear-gradient(180deg, #382023 0%, #964040 100%);"><div class="_header_149wp_65"><div class="_headerLeft_149wp_72"><!----><!----><!----></div><!--[--><!----><!--]--></div><div class="_picture_149wp_38"><!----><span class="_picturePlaceholder_149wp_96 _picturePlaceholderStatic_149wp_107" aria-hidden="true"></span><img onerror="this.setAttribute(&#39;data-error&#39;, 1)" width="200" height="133" data-nuxt-img srcset="/_ipx/fit_inside&amp;q_80&amp;f_webp&amp;s_200x133/https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwiYbf-jFk7uW-V6FjIf2WAlidxOp_pewnGnm2lElw5m6DzdypIn6RPFQgX5Z1QrEP5Ea-lobhNL7rtFTZi4xCyDK-0H06XqXEew 1x, /_ipx/fit_inside&amp;q_80&amp;f_webp&amp;s_400x266/https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwiYbf-jFk7uW-V6FjIf2WAlidxOp_pewnGnm2lElw5m6DzdypIn6RPFQgX5Z1QrEP5Ea-lobhNL7rtFTZi4xCyDK-0H06XqXEew 2x" class="_pictureImage_149wp_38" src="/_ipx/fit_inside&amp;q_80&amp;f_webp&amp;s_200x133/https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwiYbf-jFk7uW-V6FjIf2WAlidxOp_pewnGnm2lElw5m6DzdypIn6RPFQgX5Z1QrEP5Ea-lobhNL7rtFTZi4xCyDK-0H06XqXEew"></div><div class="_info_149wp_27"><div class="_infoIntro_149wp_31 skin-card-info-intro"><p class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textCenter_6d7is_40 _textRegular_6d7is_64 _textH4_6d7is_28 _textTruncate_6d7is_72 _skinName_149wp_61" style="--68ccb498:#FFFFFF;"><!--[-->AWP<!--]--></p><p class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textCenter_6d7is_40 _textSemiBold_6d7is_60 _textH4_6d7is_28 _textTruncate_6d7is_72" style="--68ccb498:#FFFFFF;"><!--[-->Принц<!--]--></p></div><!----></div></div></div><div class="_cardWrapper_1tpo6_36"><div class="ui-skin-card _caseSkinCard_1tpo6_45 _skinCard_149wp_2 _hoverEnabled_149wp_37" style="--114b6c3c:linear-gradient(180deg, #382023 0%, #964040 100%);"><div class="_header_149wp_65"><div class="_headerLeft_149wp_72"><!----><!----><!----></div><!--[--><!----><!--]--></div><div class="_picture_149wp_38"><!----><span class="_picturePlaceholder_149wp_96 _picturePlaceholderStatic_149wp_107" aria-hidden="true"></span><img onerror="this.setAttribute(&#39;data-error&#39;, 1)" width="200" height="133" data-nuxt-img srcset="/_ipx/fit_inside&amp;q_80&amp;f_webp&amp;s_200x133/https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwiYbf_jdk4veqYaF7IfysCnWRxuF4j-B-Xxa-kBkupjDLw96pcX6TZg5yCZJ5TbNZtxjtwNS2NemztgDbidoQyH-sjCga6no-6_FCD_QEyQmfGQ 1x, /_ipx/fit_inside&amp;q_80&amp;f_webp&amp;s_400x266/https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwiYbf_jdk4veqYaF7IfysCnWRxuF4j-B-Xxa-kBkupjDLw96pcX6TZg5yCZJ5TbNZtxjtwNS2NemztgDbidoQyH-sjCga6no-6_FCD_QEyQmfGQ 2x" class="_pictureImage_149wp_38" src="/_ipx/fit_inside&amp;q_80&amp;f_webp&amp;s_200x133/https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwiYbf_jdk4veqYaF7IfysCnWRxuF4j-B-Xxa-kBkupjDLw96pcX6TZg5yCZJ5TbNZtxjtwNS2NemztgDbidoQyH-sjCga6no-6_FCD_QEyQmfGQ"></div><div class="_info_149wp_27"><div class="_infoIntro_149wp_31 skin-card-info-intro"><p class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textCenter_6d7is_40 _textRegular_6d7is_64 _textH4_6d7is_28 _textTruncate_6d7is_72 _skinName_149wp_61" style="--68ccb498:#FFFFFF;"><!--[-->AWP<!--]--></p><p class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textCenter_6d7is_40 _textSemiBold_6d7is_60 _textH4_6d7is_28 _textTruncate_6d7is_72" style="--68ccb498:#FFFFFF;"><!--[-->История о драконе<!--]--></p></div><!----></div></div></div><div class="_cardWrapper_1tpo6_36"><div class="ui-skin-card _caseSkinCard_1tpo6_45 _skinCard_149wp_2 _hoverEnabled_149wp_37" style="--114b6c3c:linear-gradient(180deg, #2A221E 0%, #795531 100%);"><div class="_header_149wp_65"><div class="_headerLeft_149wp_72"><!----><!----><!----></div><!--[--><!----><!--]--></div><div class="_picture_149wp_38"><!----><span class="_picturePlaceholder_149wp_96 _picturePlaceholderStatic_149wp_107" aria-hidden="true"></span><img onerror="this.setAttribute(&#39;data-error&#39;, 1)" width="200" height="133" data-nuxt-img srcset="/_ipx/fit_inside&amp;q_80&amp;f_webp&amp;s_200x133/https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLzn4_v8ydP0PG7V6ZsOf-dC3OvzeFktd5lRi67gVMj5GnXzt__JH-SawdyDJF1ROcCu0K5xNOxZeqx5AOI2oNGnnn23ylJ8G81tNZRAs3w 1x, /_ipx/fit_inside&amp;q_80&amp;f_webp&amp;s_400x266/https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLzn4_v8ydP0PG7V6ZsOf-dC3OvzeFktd5lRi67gVMj5GnXzt__JH-SawdyDJF1ROcCu0K5xNOxZeqx5AOI2oNGnnn23ylJ8G81tNZRAs3w 2x" class="_pictureImage_149wp_38" src="/_ipx/fit_inside&amp;q_80&amp;f_webp&amp;s_200x133/https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLzn4_v8ydP0PG7V6ZsOf-dC3OvzeFktd5lRi67gVMj5GnXzt__JH-SawdyDJF1ROcCu0K5xNOxZeqx5AOI2oNGnnn23ylJ8G81tNZRAs3w"></div><div class="_info_149wp_27"><div class="_infoIntro_149wp_31 skin-card-info-intro"><p class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textCenter_6d7is_40 _textRegular_6d7is_64 _textH4_6d7is_28 _textTruncate_6d7is_72 _skinName_149wp_61" style="--68ccb498:#FFFFFF;"><!--[-->★ Штык-нож<!--]--></p><p class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textCenter_6d7is_40 _textSemiBold_6d7is_60 _textH4_6d7is_28 _textTruncate_6d7is_72" style="--68ccb498:#FFFFFF;"><!--[-->Легенды<!--]--></p></div><!----></div></div></div><div class="_cardWrapper_1tpo6_36"><div class="ui-skin-card _caseSkinCard_1tpo6_45 _skinCard_149wp_2 _hoverEnabled_149wp_37" style="--114b6c3c:linear-gradient(180deg, #2A221E 0%, #795531 100%);"><div class="_header_149wp_65"><div class="_headerLeft_149wp_72"><!----><!----><!----></div><!--[--><!----><!--]--></div><div class="_picture_149wp_38"><!----><span class="_picturePlaceholder_149wp_96 _picturePlaceholderStatic_149wp_107" aria-hidden="true"></span><img onerror="this.setAttribute(&#39;data-error&#39;, 1)" width="200" height="133" data-nuxt-img srcset="/_ipx/fit_inside&amp;q_80&amp;f_webp&amp;s_200x133/https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLzn4_v8ydP0POjV7dsMOCbB3WV_uN3ouNlSiCpkBkYvzSCkpu3d3_FaFUnXpRwEO4O50G5xoW1Y7zn5wLe3oxBxHn6jiwf7XposO8LBb1lpPPeBvHrwA 1x, /_ipx/fit_inside&amp;q_80&amp;f_webp&amp;s_400x266/https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLzn4_v8ydP0POjV7dsMOCbB3WV_uN3ouNlSiCpkBkYvzSCkpu3d3_FaFUnXpRwEO4O50G5xoW1Y7zn5wLe3oxBxHn6jiwf7XposO8LBb1lpPPeBvHrwA 2x" class="_pictureImage_149wp_38" src="/_ipx/fit_inside&amp;q_80&amp;f_webp&amp;s_200x133/https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLzn4_v8ydP0POjV7dsMOCbB3WV_uN3ouNlSiCpkBkYvzSCkpu3d3_FaFUnXpRwEO4O50G5xoW1Y7zn5wLe3oxBxHn6jiwf7XposO8LBb1lpPPeBvHrwA"></div><div class="_info_149wp_27"><div class="_infoIntro_149wp_31 skin-card-info-intro"><p class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textCenter_6d7is_40 _textRegular_6d7is_64 _textH4_6d7is_28 _textTruncate_6d7is_72 _skinName_149wp_61" style="--68ccb498:#FFFFFF;"><!--[-->Bayonet<!--]--></p><p class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textCenter_6d7is_40 _textSemiBold_6d7is_60 _textH4_6d7is_28 _textTruncate_6d7is_72" style="--68ccb498:#FFFFFF;"><!--[-->Волны<!--]--></p></div><!----></div></div></div><div class="_cardWrapper_1tpo6_36"><div class="ui-skin-card _caseSkinCard_1tpo6_45 _skinCard_149wp_2 _hoverEnabled_149wp_37" style="--114b6c3c:linear-gradient(180deg, #2A221E 0%, #795531 100%);"><div class="_header_149wp_65"><div class="_headerLeft_149wp_72"><!----><!----><!----></div><!--[--><!----><!--]--></div><div class="_picture_149wp_38"><!----><span class="_picturePlaceholder_149wp_96 _picturePlaceholderStatic_149wp_107" aria-hidden="true"></span><img onerror="this.setAttribute(&#39;data-error&#39;, 1)" width="200" height="133" data-nuxt-img srcset="/_ipx/fit_inside&amp;q_80&amp;f_webp&amp;s_200x133/https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1Wts2sab1iLvWHMWaB_uF_vORtcCS2kRQyvnPTwtegdSqUOwVxWcEjQu9b4BGxwdPuM7_g5VTe2ItMyC6vh3gf6SY__a9cBjqDXp7k 1x, /_ipx/fit_inside&amp;q_80&amp;f_webp&amp;s_400x266/https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1Wts2sab1iLvWHMWaB_uF_vORtcCS2kRQyvnPTwtegdSqUOwVxWcEjQu9b4BGxwdPuM7_g5VTe2ItMyC6vh3gf6SY__a9cBjqDXp7k 2x" class="_pictureImage_149wp_38" src="/_ipx/fit_inside&amp;q_80&amp;f_webp&amp;s_200x133/https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1Wts2sab1iLvWHMWaB_uF_vORtcCS2kRQyvnPTwtegdSqUOwVxWcEjQu9b4BGxwdPuM7_g5VTe2ItMyC6vh3gf6SY__a9cBjqDXp7k"></div><div class="_info_149wp_27"><div class="_infoIntro_149wp_31 skin-card-info-intro"><p class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textCenter_6d7is_40 _textRegular_6d7is_64 _textH4_6d7is_28 _textTruncate_6d7is_72 _skinName_149wp_61" style="--68ccb498:#FFFFFF;"><!--[-->★ Штык-нож M9<!--]--></p><p class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textCenter_6d7is_40 _textSemiBold_6d7is_60 _textH4_6d7is_28 _textTruncate_6d7is_72" style="--68ccb498:#FFFFFF;"><!--[-->Поверхностная закалка<!--]--></p></div><!----></div></div></div><div class="_cardWrapper_1tpo6_36"><div class="ui-skin-card _caseSkinCard_1tpo6_45 _skinCard_149wp_2 _hoverEnabled_149wp_37" style="--114b6c3c:linear-gradient(180deg, #2A221E 0%, #795531 100%);"><div class="_header_149wp_65"><div class="_headerLeft_149wp_72"><!----><!----><!----></div><!--[--><!----><!--]--></div><div class="_picture_149wp_38"><!----><span class="_picturePlaceholder_149wp_96 _picturePlaceholderStatic_149wp_107" aria-hidden="true"></span><img onerror="this.setAttribute(&#39;data-error&#39;, 1)" width="200" height="133" data-nuxt-img srcset="/_ipx/fit_inside&amp;q_80&amp;f_webp&amp;s_200x133/https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1Z-ua6bbZrLOmsDXKvw_tipOR7SSWqqhEooTi6l4r9KD7KcAYnC5V5EbEItxDqwdDhYurntQOKgoJGmHmoiXlN5yw9tb4CV_cn8qDJz1aWe-z5ekc 1x, /_ipx/fit_inside&amp;q_80&amp;f_webp&amp;s_400x266/https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1Z-ua6bbZrLOmsDXKvw_tipOR7SSWqqhEooTi6l4r9KD7KcAYnC5V5EbEItxDqwdDhYurntQOKgoJGmHmoiXlN5yw9tb4CV_cn8qDJz1aWe-z5ekc 2x" class="_pictureImage_149wp_38" src="/_ipx/fit_inside&amp;q_80&amp;f_webp&amp;s_200x133/https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1Z-ua6bbZrLOmsDXKvw_tipOR7SSWqqhEooTi6l4r9KD7KcAYnC5V5EbEItxDqwdDhYurntQOKgoJGmHmoiXlN5yw9tb4CV_cn8qDJz1aWe-z5ekc"></div><div class="_info_149wp_27"><div class="_infoIntro_149wp_31 skin-card-info-intro"><p class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textCenter_6d7is_40 _textRegular_6d7is_64 _textH4_6d7is_28 _textTruncate_6d7is_72 _skinName_149wp_61" style="--68ccb498:#FFFFFF;"><!--[-->★ Нож-бабочка<!--]--></p><p class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textCenter_6d7is_40 _textSemiBold_6d7is_60 _textH4_6d7is_28 _textTruncate_6d7is_72" style="--68ccb498:#FFFFFF;"><!--[-->Легенды<!--]--></p></div><!----></div></div></div><div class="_cardWrapper_1tpo6_36"><div class="ui-skin-card _caseSkinCard_1tpo6_45 _skinCard_149wp_2 _hoverEnabled_149wp_37" style="--114b6c3c:linear-gradient(180deg, #2A221E 0%, #795531 100%);"><div class="_header_149wp_65"><div class="_headerLeft_149wp_72"><!----><!----><!----></div><!--[--><!----><!--]--></div><div class="_picture_149wp_38"><!----><span class="_picturePlaceholder_149wp_96 _picturePlaceholderStatic_149wp_107" aria-hidden="true"></span><img onerror="this.setAttribute(&#39;data-error&#39;, 1)" width="200" height="133" data-nuxt-img srcset="/_ipx/fit_inside&amp;q_80&amp;f_webp&amp;s_200x133/https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1M5vahf6lsK_WBMWad_vRzsvNocCW6khUz_W-Gy4n9cC3BOwIhA5t2ELFbuhm8x9LhYevq5AzZ3tkUmyr42HtIvXp1o7FVC_3pdDk 1x, /_ipx/fit_inside&amp;q_80&amp;f_webp&amp;s_400x266/https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1M5vahf6lsK_WBMWad_vRzsvNocCW6khUz_W-Gy4n9cC3BOwIhA5t2ELFbuhm8x9LhYevq5AzZ3tkUmyr42HtIvXp1o7FVC_3pdDk 2x" class="_pictureImage_149wp_38" src="/_ipx/fit_inside&amp;q_80&amp;f_webp&amp;s_200x133/https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1M5vahf6lsK_WBMWad_vRzsvNocCW6khUz_W-Gy4n9cC3BOwIhA5t2ELFbuhm8x9LhYevq5AzZ3tkUmyr42HtIvXp1o7FVC_3pdDk"></div><div class="_info_149wp_27"><div class="_infoIntro_149wp_31 skin-card-info-intro"><p class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textCenter_6d7is_40 _textRegular_6d7is_64 _textH4_6d7is_28 _textTruncate_6d7is_72 _skinName_149wp_61" style="--68ccb498:#FFFFFF;"><!--[-->★ Коготь<!--]--></p><p class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textCenter_6d7is_40 _textSemiBold_6d7is_60 _textH4_6d7is_28 _textTruncate_6d7is_72" style="--68ccb498:#FFFFFF;"><!--[-->Убийство<!--]--></p></div><!----></div></div></div><div class="_cardWrapper_1tpo6_36"><div class="ui-skin-card _caseSkinCard_1tpo6_45 _skinCard_149wp_2 _hoverEnabled_149wp_37" style="--114b6c3c:linear-gradient(180deg, #2A221E 0%, #795531 100%);"><div class="_header_149wp_65"><div class="_headerLeft_149wp_72"><!----><!----><!----></div><!--[--><!----><!--]--></div><div class="_picture_149wp_38"><!----><span class="_picturePlaceholder_149wp_96 _picturePlaceholderStatic_149wp_107" aria-hidden="true"></span><img onerror="this.setAttribute(&#39;data-error&#39;, 1)" width="200" height="133" data-nuxt-img srcset="/_ipx/fit_inside&amp;q_80&amp;f_webp&amp;s_200x133/https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1Q7uCvZaZkNM-QG1ibwPx3vd5lQDu2qhEutDWR1IqrIHLCZlUmDJYlTLFb50HuwdyxPu2w4lCKjI5HniT2jS1PuCxj5e0cEf1y9ZCADXU 1x, /_ipx/fit_inside&amp;q_80&amp;f_webp&amp;s_400x266/https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1Q7uCvZaZkNM-QG1ibwPx3vd5lQDu2qhEutDWR1IqrIHLCZlUmDJYlTLFb50HuwdyxPu2w4lCKjI5HniT2jS1PuCxj5e0cEf1y9ZCADXU 2x" class="_pictureImage_149wp_38" src="/_ipx/fit_inside&amp;q_80&amp;f_webp&amp;s_200x133/https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1Q7uCvZaZkNM-QG1ibwPx3vd5lQDu2qhEutDWR1IqrIHLCZlUmDJYlTLFb50HuwdyxPu2w4lCKjI5HniT2jS1PuCxj5e0cEf1y9ZCADXU"></div><div class="_info_149wp_27"><div class="_infoIntro_149wp_31 skin-card-info-intro"><p class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textCenter_6d7is_40 _textRegular_6d7is_64 _textH4_6d7is_28 _textTruncate_6d7is_72 _skinName_149wp_61" style="--68ccb498:#FFFFFF;"><!--[-->★ Керамбит<!--]--></p><p class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textCenter_6d7is_40 _textSemiBold_6d7is_60 _textH4_6d7is_28 _textTruncate_6d7is_72" style="--68ccb498:#FFFFFF;"><!--[-->Легенды<!--]--></p></div><!----></div></div></div><div class="_cardWrapper_1tpo6_36"><div class="ui-skin-card _caseSkinCard_1tpo6_45 _skinCard_149wp_2 _hoverEnabled_149wp_37" style="--114b6c3c:linear-gradient(180deg, #2A221E 0%, #795531 100%);"><div class="_header_149wp_65"><div class="_headerLeft_149wp_72"><!----><!----><!----></div><!--[--><!----><!--]--></div><div class="_picture_149wp_38"><!----><span class="_picturePlaceholder_149wp_96 _picturePlaceholderStatic_149wp_107" aria-hidden="true"></span><img onerror="this.setAttribute(&#39;data-error&#39;, 1)" width="200" height="133" data-nuxt-img srcset="/_ipx/fit_inside&amp;q_80&amp;f_webp&amp;s_200x133/https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1Wts2sab1iLvWHMWaR_uh3tORWQyC0nQlp4znQytr6cnjFbg8oC8BzRrQK50S-lNDgP-_r5wWP3t5CyX37jCIb7DErvbiJu9Hv_g 1x, /_ipx/fit_inside&amp;q_80&amp;f_webp&amp;s_400x266/https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1Wts2sab1iLvWHMWaR_uh3tORWQyC0nQlp4znQytr6cnjFbg8oC8BzRrQK50S-lNDgP-_r5wWP3t5CyX37jCIb7DErvbiJu9Hv_g 2x" class="_pictureImage_149wp_38" src="/_ipx/fit_inside&amp;q_80&amp;f_webp&amp;s_200x133/https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1Wts2sab1iLvWHMWaR_uh3tORWQyC0nQlp4znQytr6cnjFbg8oC8BzRrQK50S-lNDgP-_r5wWP3t5CyX37jCIb7DErvbiJu9Hv_g"></div><div class="_info_149wp_27"><div class="_infoIntro_149wp_31 skin-card-info-intro"><p class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textCenter_6d7is_40 _textRegular_6d7is_64 _textH4_6d7is_28 _textTruncate_6d7is_72 _skinName_149wp_61" style="--68ccb498:#FFFFFF;"><!--[-->★ Штык-нож M9<!--]--></p><p class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textCenter_6d7is_40 _textSemiBold_6d7is_60 _textH4_6d7is_28 _textTruncate_6d7is_72" style="--68ccb498:#FFFFFF;"><!--[-->Градиент<!--]--></p></div><!----></div></div></div><div class="_cardWrapper_1tpo6_36"><div class="ui-skin-card _caseSkinCard_1tpo6_45 _skinCard_149wp_2 _hoverEnabled_149wp_37" style="--114b6c3c:linear-gradient(180deg, #2A221E 0%, #795531 100%);"><div class="_header_149wp_65"><div class="_headerLeft_149wp_72"><!----><!----><!----></div><!--[--><!----><!--]--></div><div class="_picture_149wp_38"><!----><span class="_picturePlaceholder_149wp_96 _picturePlaceholderStatic_149wp_107" aria-hidden="true"></span><img onerror="this.setAttribute(&#39;data-error&#39;, 1)" width="200" height="133" data-nuxt-img srcset="/_ipx/fit_inside&amp;q_80&amp;f_webp&amp;s_200x133/https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1Q7uCvZaZkNM-SA1iKxOxksd5kSi26gBBpsjmEnIquJS2eagB1A5F3RrRYtBS9ktGzNbvhtg3b2I5Anyj-jH9NvzErvbizZcWkvw 1x, /_ipx/fit_inside&amp;q_80&amp;f_webp&amp;s_400x266/https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1Q7uCvZaZkNM-SA1iKxOxksd5kSi26gBBpsjmEnIquJS2eagB1A5F3RrRYtBS9ktGzNbvhtg3b2I5Anyj-jH9NvzErvbizZcWkvw 2x" class="_pictureImage_149wp_38" src="/_ipx/fit_inside&amp;q_80&amp;f_webp&amp;s_200x133/https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1Q7uCvZaZkNM-SA1iKxOxksd5kSi26gBBpsjmEnIquJS2eagB1A5F3RrRYtBS9ktGzNbvhtg3b2I5Anyj-jH9NvzErvbizZcWkvw"></div><div class="_info_149wp_27"><div class="_infoIntro_149wp_31 skin-card-info-intro"><p class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textCenter_6d7is_40 _textRegular_6d7is_64 _textH4_6d7is_28 _textTruncate_6d7is_72 _skinName_149wp_61" style="--68ccb498:#FFFFFF;"><!--[-->★ Керамбит<!--]--></p><p class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textCenter_6d7is_40 _textSemiBold_6d7is_60 _textH4_6d7is_28 _textTruncate_6d7is_72" style="--68ccb498:#FFFFFF;"><!--[-->Убийство<!--]--></p></div><!----></div></div></div><div class="_cardWrapper_1tpo6_36"><div class="ui-skin-card _caseSkinCard_1tpo6_45 _skinCard_149wp_2 _hoverEnabled_149wp_37" style="--114b6c3c:linear-gradient(180deg, #2A221E 0%, #795531 100%);"><div class="_header_149wp_65"><div class="_headerLeft_149wp_72"><!----><!----><!----></div><!--[--><!----><!--]--></div><div class="_picture_149wp_38"><!----><span class="_picturePlaceholder_149wp_96 _picturePlaceholderStatic_149wp_107" aria-hidden="true"></span><img onerror="this.setAttribute(&#39;data-error&#39;, 1)" width="200" height="133" data-nuxt-img srcset="/_ipx/fit_inside&amp;q_80&amp;f_webp&amp;s_200x133/https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1Z-ua6bbZrLOmsCXSvw_tipOR7SSWqqhwypzKRiID3KCj4Ml93UtZuROIDtUawltG1N-Pj4gaMg98Xyy2q2CxN63k54uwHBfd0-_GEhwHBOap9v8dVISN0PQ 1x, /_ipx/fit_inside&amp;q_80&amp;f_webp&amp;s_400x266/https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1Z-ua6bbZrLOmsCXSvw_tipOR7SSWqqhwypzKRiID3KCj4Ml93UtZuROIDtUawltG1N-Pj4gaMg98Xyy2q2CxN63k54uwHBfd0-_GEhwHBOap9v8dVISN0PQ 2x" class="_pictureImage_149wp_38" src="/_ipx/fit_inside&amp;q_80&amp;f_webp&amp;s_200x133/https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1Z-ua6bbZrLOmsCXSvw_tipOR7SSWqqhwypzKRiID3KCj4Ml93UtZuROIDtUawltG1N-Pj4gaMg98Xyy2q2CxN63k54uwHBfd0-_GEhwHBOap9v8dVISN0PQ"></div><div class="_info_149wp_27"><div class="_infoIntro_149wp_31 skin-card-info-intro"><p class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textCenter_6d7is_40 _textRegular_6d7is_64 _textH4_6d7is_28 _textTruncate_6d7is_72 _skinName_149wp_61" style="--68ccb498:#FFFFFF;"><!--[-->★ Нож-бабочка<!--]--></p><p class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textCenter_6d7is_40 _textSemiBold_6d7is_60 _textH4_6d7is_28 _textTruncate_6d7is_72" style="--68ccb498:#FFFFFF;"><!--[-->Автотроника<!--]--></p></div><!----></div></div></div><div class="_cardWrapper_1tpo6_36"><div class="ui-skin-card _caseSkinCard_1tpo6_45 _skinCard_149wp_2 _hoverEnabled_149wp_37" style="--114b6c3c:linear-gradient(180deg, #2A221E 0%, #795531 100%);"><div class="_header_149wp_65"><div class="_headerLeft_149wp_72"><!----><!----><!----></div><!--[--><!----><!--]--></div><div class="_picture_149wp_38"><!----><span class="_picturePlaceholder_149wp_96 _picturePlaceholderStatic_149wp_107" aria-hidden="true"></span><img onerror="this.setAttribute(&#39;data-error&#39;, 1)" width="200" height="133" data-nuxt-img srcset="/_ipx/fit_inside&amp;q_80&amp;f_webp&amp;s_200x133/https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1Wts2sab1iLvWHMWad_uN3ouNlSha1lBkijDGMnYftb3OTbVRyD8Z1RrNctkS6kobkZLzi7gTW2NpFxH33hi9Nuno65uxXAqs7uvqA7lyFHH4 1x, /_ipx/fit_inside&amp;q_80&amp;f_webp&amp;s_400x266/https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1Wts2sab1iLvWHMWad_uN3ouNlSha1lBkijDGMnYftb3OTbVRyD8Z1RrNctkS6kobkZLzi7gTW2NpFxH33hi9Nuno65uxXAqs7uvqA7lyFHH4 2x" class="_pictureImage_149wp_38" src="/_ipx/fit_inside&amp;q_80&amp;f_webp&amp;s_200x133/https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1Wts2sab1iLvWHMWad_uN3ouNlSha1lBkijDGMnYftb3OTbVRyD8Z1RrNctkS6kobkZLzi7gTW2NpFxH33hi9Nuno65uxXAqs7uvqA7lyFHH4"></div><div class="_info_149wp_27"><div class="_infoIntro_149wp_31 skin-card-info-intro"><p class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textCenter_6d7is_40 _textRegular_6d7is_64 _textH4_6d7is_28 _textTruncate_6d7is_72 _skinName_149wp_61" style="--68ccb498:#FFFFFF;"><!--[-->★ Штык-нож M9<!--]--></p><p class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textCenter_6d7is_40 _textSemiBold_6d7is_60 _textH4_6d7is_28 _textTruncate_6d7is_72" style="--68ccb498:#FFFFFF;"><!--[-->Мраморный градиент<!--]--></p></div><!----></div></div></div><!--]--></div></div></div><!--]--><!--]--></div></div><div><footer class="_appFooter_jh8cn_2"><div class="ui-container _container_1k9hh_2 _big_1k9hh_10"><!--[--><div class="_wrapper_jh8cn_7"><div class="_wrapperContent_jh8cn_12"><div class="_info_jh8cn_32"><div class="_infoTop_jh8cn_37"><a href="/ru" class="_footerLogo_jh8cn_47"><img onerror="this.setAttribute(&#39;data-error&#39;, 1)" width="182" height="56" alt="Логотип" data-nuxt-img srcset="/assets/images/all/logo.svg 1x" src="/assets/images/all/logo.svg"></a><div class="n-select _select_1n8uh_2 _withShadows_1n8uh_50 _langSelect_1wd96_2 _languageSelect_jh8cn_61" style="--3dbe6696:12px;--3fa0c9d4:#24272F;--6d987a40:#3B3F4D;--1240ad5f:#A4A6B3;--f6874b0c:14px;--4da302b1:600;--225661f4:16px;--4fc87646:#A4A6B3;--721bda90:14px;--4d68b922:600;--732473b2:16px;"><!--[--><div class="n-base-selection __internal-selection-dark-124nuv0-s-dgqup4 n-base-selection--selected" style=""><div class="n-base-selection-label" tabindex="0"><div class="n-base-selection-input" title="ru"><div class="n-base-selection-input__content"><div class="_selectOptionContainer_1wd96_11"><img onerror="this.setAttribute(&#39;data-error&#39;, 1)" width="22" height="22" alt data-nuxt-img srcset="/assets/images/all/languages/ru.svg 1x, /assets/images/all/languages/ru.svg 2x" class="_selectIcon_1wd96_15" src="/assets/images/all/languages/ru.svg"><p class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textLeft_6d7is_48 _textSemiBold_6d7is_60 _textH4_6d7is_28 _textTruncate_6d7is_72" style="--68ccb498:#FFFFFF;"><!--[-->Русский<!--]--></p></div></div></div><!--[--><div class="n-base-loading n-base-suffix" role="img" aria-label="loading"><div class="n-base-loading__placeholder"><div class="n-base-clear"><div class="n-base-clear__placeholder"><i class="n-base-icon n-base-suffix__arrow"><!--[--><!--[--><!--[--><span class="_iconPlaceholder_15eh8_32" style="width:12px;height:12px;"></span><!--]--><!--]--><!--]--></i></div></div></div></div><!--]--></div><div class="n-base-selection__border"></div><div class="n-base-selection__state-border"></div></div><!----><!--]--></div></div><div class="_desc_jh8cn_23 _descPre_jh8cn_27">ОсОО «НОВАПЭЙ», Адрес компании: Кыргызская республика, Бишкек, Свердловский район, ул Киевская 62; Номер ОГРН: 175671-3301-ООО, ИНН: 9909710276</div><div class="_infoUs_jh8cn_42"><a href="mailto:support@dogdrop.io" rel="noopener noreferrer" viewtransition="false" class="_link_7zooj_2 _linkFull_7zooj_6"><button class="__button-dark-124nuv0-lsmd-eiefyb n-button n-button--default-type n-button--small-type _button_1e6ax_2 _withShadows_1e6ax_59 _primaryButton_1e6ax_69" tabindex="0" type="button" style="--7adddbe4:#FFA826;--426821df:4px;--0358dfce:#FFA826;--033c6b6a:#FFA826;--3c076634:#FFA826;--7a1c34ce:#5D4C2F;--7acd31e6:#AD7D2B;--bdc47aac:#FFA826;--37667482:#5D4C2F;--5b8b07b0:#FFD993;--73fb5b64:#FFD993;--03d44012:auto;"><!----><!----><span class="n-button__content"><template><!----></template><div class="_sideWrapper_1e6ax_148"><!--[--><div class="_iconWrapper_7zooj_18"><!--[--><!--[--><span class="_iconPlaceholder_15eh8_32" style="width:18px;height:18px;"></span><!--]--><!--]--></div><!--]--></div><div class="_buttonContent_1e6ax_119"><!--[--><!--[--><p class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textLeft_6d7is_48 _textSemiBold_6d7is_60 _textH4_6d7is_28" style="--68ccb498:#21232A;"><!--[-->support@dogdrop.io<!--]--></p><!--]--><!--]--></div><!----></span><div aria-hidden="true" class="n-base-wave"></div><!----><!----></button></a><div class="_socialLinks_132iq_2"><!--[--><a href="https://t.me/dogdrop" target="_blank" rel="noopener noreferrer" class="_link_132iq_6"><!--[--><span class="_iconPlaceholder_15eh8_32" style="width:24px;height:24px;"></span><!--]--></a><!--]--></div></div></div><div class="_navWrapper_jh8cn_17"><div class="_navigationColumn_1ckle_2"><p class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textLeft_6d7is_48 _textSemiBold_6d7is_60 _textH3_6d7is_24 _title_1ckle_6" style="--68ccb498:#FFFFFF;"><!--[-->Игры<!--]--></p><div class="_column_1ckle_10"><!--[--><!--[--><a href="/ru" class="_link_1ckle_14"><p class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textLeft_6d7is_48 _textRegular_6d7is_64 _textH3_6d7is_24" style="--68ccb498:#A4A6B3;"><!--[-->Кейсы<!--]--></p></a><!--]--><!--[--><a href="/ru/upgrade" class="_link_1ckle_14"><p class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textLeft_6d7is_48 _textRegular_6d7is_64 _textH3_6d7is_24" style="--68ccb498:#A4A6B3;"><!--[-->Апгрейд<!--]--></p></a><!--]--><!--[--><a href="/ru/digging" class="_link_1ckle_14"><p class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textLeft_6d7is_48 _textRegular_6d7is_64 _textH3_6d7is_24" style="--68ccb498:#A4A6B3;"><!--[-->Раскопки<!--]--></p></a><!--]--><!--]--></div></div><div class="_navigationColumn_1ckle_2"><p class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textLeft_6d7is_48 _textSemiBold_6d7is_60 _textH3_6d7is_24 _title_1ckle_6" style="--68ccb498:#FFFFFF;"><!--[-->О нас<!--]--></p><div class="_column_1ckle_10"><!--[--><!--[--><a href="/ru/terms-of-service" class="_link_1ckle_14"><p class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textLeft_6d7is_48 _textRegular_6d7is_64 _textH3_6d7is_24" style="--68ccb498:#A4A6B3;"><!--[-->Пользовательское соглашение<!--]--></p></a><!--]--><!--[--><a href="/ru/privacy-policy" class="_link_1ckle_14"><p class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textLeft_6d7is_48 _textRegular_6d7is_64 _textH3_6d7is_24" style="--68ccb498:#A4A6B3;"><!--[-->Политика конфиденциальности<!--]--></p></a><!--]--><!--[--><a href="/ru/faq" class="_link_1ckle_14"><p class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textLeft_6d7is_48 _textRegular_6d7is_64 _textH3_6d7is_24" style="--68ccb498:#A4A6B3;"><!--[-->FAQ<!--]--></p></a><!--]--><!--[--><a href="/ru/contacts" class="_link_1ckle_14"><p class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textLeft_6d7is_48 _textRegular_6d7is_64 _textH3_6d7is_24" style="--68ccb498:#A4A6B3;"><!--[-->Контакты<!--]--></p></a><!--]--><!--[--><a href="https://dogdrop.partners" rel="noopener noreferrer" target="_blank" class="_link_1ckle_14"><p class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textLeft_6d7is_48 _textRegular_6d7is_64 _textH3_6d7is_24" style="--68ccb498:#A4A6B3;"><!--[-->Партнерская программа<!--]--></p></a><!--]--><!--]--></div></div></div></div><div class="_wrapper_raat5_2 _footerSpine_jh8cn_56"><img onerror="this.setAttribute(&#39;data-error&#39;, 1)" width="709" height="494" alt data-nuxt-img srcset="/_ipx/f_webp&amp;s_709x494/assets/images/all/footer/sobaka.png 1x, /_ipx/f_webp&amp;s_1418x988/assets/images/all/footer/sobaka.png 2x" style="" class="_fallback_raat5_7" aria-hidden="true" src="/_ipx/f_webp&amp;s_709x494/assets/images/all/footer/sobaka.png"><canvas width="460" height="420" aria-label="Изображение в футере" class="_canvas_raat5_11 _canvasHidden_raat5_15"></canvas></div></div><!--]--></div></footer></div></main><nav class="_mobileNavigation_ej10v_2" style="grid-template-columns:repeat(5, minmax(0, 1fr));"><!--[--><a href="/ru" class="_link_7zooj_2 _linkFull_7zooj_6 _itemLink_xflcb_2"><button class="__button-dark-124nuv0-lsmd-wvlm8c n-button n-button--default-type n-button--small-type _button_1e6ax_2 _fullButton_1e6ax_111 _itemButton_xflcb_3" tabindex="0" type="button" style="--7adddbe4:transparent;--426821df:4px;--0358dfce:transparent;--033c6b6a:transparent;--3c076634:transparent;--7a1c34ce:transparent;--7acd31e6:transparent;--bdc47aac:transparent;--37667482:transparent;--5b8b07b0:transparent;--73fb5b64:transparent;--03d44012:auto;"><!----><!----><span class="n-button__content"><template><!----></template><div class="_sideWrapper_1e6ax_148"><!--[--><div class="_iconWrapper_7zooj_18"><!--[--><span class="_iconWrapper_xflcb_16"><!--[--><span class="_iconPlaceholder_15eh8_32" style="width:24px;height:24px;"></span><!--]--><!----></span><!--]--></div><!--]--></div><div class="_buttonContent_1e6ax_119"><!--[--><!--[--><span class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textLeft_6d7is_48 _textSemiBold_6d7is_60 _textH5_6d7is_32 _textUppercase_6d7is_68 _label_xflcb_24" style="--68ccb498:#A4A6B3;"><!--[-->Кейсы<!--]--></span><!--]--><!--]--></div><!----></span><div aria-hidden="true" class="n-base-wave"></div><!----><!----></button></a><a href="/ru/upgrade" class="_link_7zooj_2 _linkFull_7zooj_6 _itemLink_xflcb_2"><button class="__button-dark-124nuv0-lsmd-wvlm8c n-button n-button--default-type n-button--small-type _button_1e6ax_2 _fullButton_1e6ax_111 _itemButton_xflcb_3" tabindex="0" type="button" style="--7adddbe4:transparent;--426821df:4px;--0358dfce:transparent;--033c6b6a:transparent;--3c076634:transparent;--7a1c34ce:transparent;--7acd31e6:transparent;--bdc47aac:transparent;--37667482:transparent;--5b8b07b0:transparent;--73fb5b64:transparent;--03d44012:auto;"><!----><!----><span class="n-button__content"><template><!----></template><div class="_sideWrapper_1e6ax_148"><!--[--><div class="_iconWrapper_7zooj_18"><!--[--><span class="_iconWrapper_xflcb_16"><!--[--><span class="_iconPlaceholder_15eh8_32" style="width:24px;height:24px;"></span><!--]--><!----></span><!--]--></div><!--]--></div><div class="_buttonContent_1e6ax_119"><!--[--><!--[--><span class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textLeft_6d7is_48 _textSemiBold_6d7is_60 _textH5_6d7is_32 _textUppercase_6d7is_68 _label_xflcb_24" style="--68ccb498:#A4A6B3;"><!--[-->Апгрейд<!--]--></span><!--]--><!--]--></div><!----></span><div aria-hidden="true" class="n-base-wave"></div><!----><!----></button></a><a href="/ru/digging" class="_link_7zooj_2 _linkFull_7zooj_6 _itemLink_xflcb_2"><button class="__button-dark-124nuv0-lsmd-wvlm8c n-button n-button--default-type n-button--small-type _button_1e6ax_2 _fullButton_1e6ax_111 _itemButton_xflcb_3" tabindex="0" type="button" style="--7adddbe4:transparent;--426821df:4px;--0358dfce:transparent;--033c6b6a:transparent;--3c076634:transparent;--7a1c34ce:transparent;--7acd31e6:transparent;--bdc47aac:transparent;--37667482:transparent;--5b8b07b0:transparent;--73fb5b64:transparent;--03d44012:auto;"><!----><!----><span class="n-button__content"><template><!----></template><div class="_sideWrapper_1e6ax_148"><!--[--><div class="_iconWrapper_7zooj_18"><!--[--><span class="_iconWrapper_xflcb_16"><!--[--><span class="_iconPlaceholder_15eh8_32" style="width:24px;height:24px;"></span><!--]--><!----></span><!--]--></div><!--]--></div><div class="_buttonContent_1e6ax_119"><!--[--><!--[--><span class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textLeft_6d7is_48 _textSemiBold_6d7is_60 _textH5_6d7is_32 _textUppercase_6d7is_68 _label_xflcb_24" style="--68ccb498:#A4A6B3;"><!--[-->Раскопки<!--]--></span><!--]--><!--]--></div><!----></span><div aria-hidden="true" class="n-base-wave"></div><!----><!----></button></a><a href="/ru/bonus" class="_link_7zooj_2 _linkFull_7zooj_6 _itemLink_xflcb_2"><button class="__button-dark-124nuv0-lsmd-wvlm8c n-button n-button--default-type n-button--small-type _button_1e6ax_2 _fullButton_1e6ax_111 _itemButton_xflcb_3" tabindex="0" type="button" style="--7adddbe4:transparent;--426821df:4px;--0358dfce:transparent;--033c6b6a:transparent;--3c076634:transparent;--7a1c34ce:transparent;--7acd31e6:transparent;--bdc47aac:transparent;--37667482:transparent;--5b8b07b0:transparent;--73fb5b64:transparent;--03d44012:auto;"><!----><!----><span class="n-button__content"><template><!----></template><div class="_sideWrapper_1e6ax_148"><!--[--><div class="_iconWrapper_7zooj_18"><!--[--><span class="_iconWrapper_xflcb_16"><!--[--><span class="_iconPlaceholder_15eh8_32" style="width:24px;height:24px;"></span><!--]--><span class="_newBadge_98hle_2 _small_98hle_9 _newBadge_xflcb_20"><span class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textLeft_6d7is_48 _textBold_6d7is_56 _textH5_6d7is_32 _textUppercase_6d7is_68 _text_98hle_12" style="--68ccb498:#21232A;"><!--[-->New<!--]--></span></span></span><!--]--></div><!--]--></div><div class="_buttonContent_1e6ax_119"><!--[--><!--[--><span class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textLeft_6d7is_48 _textSemiBold_6d7is_60 _textH5_6d7is_32 _textUppercase_6d7is_68 _label_xflcb_24" style="--68ccb498:#A4A6B3;"><!--[-->Бонусы<!--]--></span><!--]--><!--]--></div><!----></span><div aria-hidden="true" class="n-base-wave"></div><!----><!----></button></a><a href="/ru/calendar" class="_link_7zooj_2 _linkFull_7zooj_6 _itemLink_xflcb_2"><button class="__button-dark-124nuv0-lsmd-wvlm8c n-button n-button--default-type n-button--small-type _button_1e6ax_2 _fullButton_1e6ax_111 _itemButton_xflcb_3" tabindex="0" type="button" style="--7adddbe4:transparent;--426821df:4px;--0358dfce:transparent;--033c6b6a:transparent;--3c076634:transparent;--7a1c34ce:transparent;--7acd31e6:transparent;--bdc47aac:transparent;--37667482:transparent;--5b8b07b0:transparent;--73fb5b64:transparent;--03d44012:auto;"><!----><!----><span class="n-button__content"><template><!----></template><div class="_sideWrapper_1e6ax_148"><!--[--><div class="_iconWrapper_7zooj_18"><!--[--><span class="_iconWrapper_xflcb_16"><!--[--><span class="_iconPlaceholder_15eh8_32" style="width:24px;height:24px;"></span><!--]--><!----></span><!--]--></div><!--]--></div><div class="_buttonContent_1e6ax_119"><!--[--><!--[--><span class="n-text __text-dark-124nuv0-d ui-kit-text _paragraph_6d7is_2 _textLeft_6d7is_48 _textSemiBold_6d7is_60 _textH5_6d7is_32 _textUppercase_6d7is_68 _label_xflcb_24" style="--68ccb498:#A4A6B3;"><!--[-->Календарь<!--]--></span><!--]--><!--]--></div><!----></span><div aria-hidden="true" class="n-base-wave"></div><!----><!----></button></a><!--]--></nav><span></span></div><span></span><!--]--><!--]--><!----><!--]--></div></div><div id="teleports"></div><script type="application/json" data-nuxt-data="nuxt-app" data-ssr="true" id="__NUXT_DATA__">[["ShallowReactive",1],{"data":2,"state":372,"once":381,"_errors":382,"serverRendered":227,"path":384,"pinia":385},["ShallowReactive",3],{"site-sounds":4,"site-content:RU":17,"box-history":27,"_apollo:relay":278,"_apollo:hasura":279,"_apollo:backend":371},{"row":5},{"alertNotificationUrl":6,"assetSelectUrl":7,"contractProcessUrl":8,"rouletteEndUrl":9,"rouletteSlotUrl":10,"startCaseUpgradeUrl":11,"successActionUrl":12,"upgradeFailedUrl":13,"upgradeResetUrl":14,"upgradeSuccessUrl":15,"__typename":16},"/public/sounds/alert-notification-1778843474568.mp3","/public/sounds/asset-select-1778844262661.mp3","/public/sounds/contract-process-7ce44991-808f-4aa9-921f-7a4cb820c8bb.mp3","/public/sounds/roulette-end-1778845182901.mp3","/public/sounds/roulette-slot-1778853382169.mp3","/public/sounds/start-case-upgrade-1778853869147.mp3","/public/sounds/success-action-1778843513136.mp3","/public/sounds/upgrade-failed-1778843519806.mp3","/public/sounds/upgrade-reset-1778843525950.mp3","/public/sounds/upgrade-success-1778843530612.mp3","SiteSound",{"record":18},{"id":19,"locale":20,"agreement":21,"companyInfo":22,"contactEmail":23,"privacyPolicy":24,"updatedAt":25,"__typename":26},1,"RU","**Внимание!** Пожалуйста, ознакомьтесь с настоящим пользовательским соглашением до начала использования сайта dogdrop.io и его программных средств. Регистрация (авторизация) на сайте будет означать ваше согласие с условиями настоящего пользовательского соглашения. Если Вы не согласны с условиями настоящего пользовательского соглашения, не регистрируйтесь (авторизируйтесь) на сайте и не используйте его программные средства.\n\n**Редакция от 28.08.2026**\n\n---\n\n## 1. Термины и определения\n\n1.1 В настоящем пользовательском соглашении, если из текста прямо не вытекает иное, следующие термины будут иметь указанные ниже значения:\n\n- **«Steam», «Служба Steam»** — Онлайновая услуга, предлагаемая корпорацией Valve, являющейся правообладателем объектов Инвентаря.\n\n- **«Владелец»** — ОсОО «НОВАПЭЙ», Адрес компании: Кыргызская республика, Бишкек, Свердловский район, ул Киевская 62; Номер ОГРН: 175671-3301-ООО, ИНН: 9909710276.\n\n- **«Инвентарь»** — Возможность использовать один из указанных в Кейсе объектов в соответствии с соглашением подписчика службы Steam, размещенным в сети Интернет по адресу: http://store.steampowered.com/subscriber_agreement/russian/.\n\n- **«Кейс»** — Совокупность защищенных страниц Сайта, созданных в результате регистрации Пользователя, используя которые Пользователь имеет возможность пользоваться всеми или некоторыми функциональными возможностями Сайта. Доступ в Личный кабинет осуществляется в следующем порядке: нажатие кнопки «Войти через Steam» на Сайте, после чего Пользователь будет автоматически перенаправлен на сайт в сети Интернет по адресу: https://steamcommunity.com/; внесение Пользователем имени пользователя (подписчика) Steam и пароля в специальную форму, нажатие кнопки «Войти», расположенные в сети Интернет по адресу https://steamcommunity.com/; либо посредством открытия Сайта в случае, если Пользователь ранее не производил выход из Личного кабинета путем нажатия кнопки «Выход».\n\n- **«Пользователь»** — Дееспособное физическое лицо, достигшее 18 (восемнадцати) лет, имеющее аккаунт Steam, заключившее с Владельцем Соглашение.\n\n- **«Сайт»** — Составные произведения, представляющие собой совокупность информации, текстов, графических элементов, дизайна, изображений, фото и видеоматериалов, программ для ЭВМ, иных результатов интеллектуальной деятельности, за исключением Инвентаря, содержащихся в информационной системе, обеспечивающей доступность такой информации в сети Интернет в пределах доменной зоны dogdrop.io.\n\n- **«Соглашение»** — Настоящее пользовательское соглашение.\n\n- **«Стороны»** — Владелец и Пользователь.\n\n1.2 Названия заголовков (статей) Соглашения предназначены исключительно для удобства пользования текстом Соглашения и буквального юридического значения не имеют.\n\n---\n\n## 2. Заключение Соглашения\n\n2.1 Текст Соглашения, постоянно размещенный в сети Интернет по сетевому адресу https://dogdrop.io/terms-of-service и доступный при регистрации (авторизации) на Сайте, содержит все существенные условия Соглашения и является предложением Владельца заключить Соглашение с любым полностью дееспособным третьим лицом, использующим Сайт, на указанных в тексте Соглашения условиях. Текст Соглашения является публичной офертой в соответствии с законодательством автономного острова Анжуан (также известного как Ндзуани), который входит в состав Союза Коморских Островов.\n\n2.2 Надлежащим акцептом настоящей оферты считается последовательное осуществление третьим лицом следующих действий:\n\n2.2.1. Ознакомление с условиями Соглашения;\n\n2.2.2. Проставление символа в специальном поле под заголовком «Я принимаю условия пользовательского соглашения»;\n\n2.2.3. Авторизация на Сайте путем перехода по ссылке «Войти через Steam» и осуществления авторизации в открывшемся окне через уже имеющийся аккаунт Steam или путем создания нового аккаунта Steam.\n\n2.3 Регистрируясь и/или авторизуясь на Сайте, лицо подтверждает и гарантирует, что ему исполнилось 18 (восемнадцать) лет и оно обладает полной дееспособностью, необходимой для заключения Соглашения. Использование Сайта, Кейсов и Личного кабинета лицами, не достигшими 18-летнего возраста, запрещено. Владелец вправе в любой момент запросить у Пользователя подтверждение достижения им указанного возраста и/или заблокировать доступ к Сайту при наличии обоснованных сомнений в его соответствии данному требованию.\n\n---\n\n## 3. Предмет Соглашения\n\nВладелец предоставляет Пользователю:\n\n3.1 Безвозмездную простую (неисключительную) лицензию на использование Сайта и его программных средств по их прямому назначению, как то предусмотрено явными пользовательскими функциями Сайта и Личного кабинета;\n\n3.2 Возмездную простую (неисключительную) лицензию на использование Кейса по его прямому назначению, при этом стоимость лицензии на использование определенного Кейса указана на Сайте.\n\n3.3 Указанная в пункте 3.1 Соглашения лицензия предоставляется Пользователю на срок, в течение которого, и в пределах территории, на которой Сайт и Личный кабинет остаются доступными для Пользователя.\n\n3.4 Указанная в пункте 3.2 Соглашения лицензия предоставляется Пользователю в пределах территории, на которой Кейс остается доступным для Пользователя в течение срока с момента оплаты Пользователем вознаграждения за использование конкретного Кейса до момента определения Инвентаря с помощью такого Кейса.\n\n---\n\n## 4. Возврат средств\n\n4.1 Возврат средств возможен только при одновременном соблюдении следующих условий:\n\n4.1.1. Средства были внесены на баланс, но не использованы (не были потрачены на внутриигровые функции, включая покупку, апгрейды, контракты, розыгрыши и пр.);\n\n4.1.2. С момента пополнения не прошло более 14 (четырнадцати) календарных дней;\n\n4.1.3. Пользователь инициировал возврат по установленной процедуре, включая прохождение верификации.\n\n4.2 Владелец оставляет за собой право отказать в возврате, если:\n\n4.2.1. Средства были полностью или частично использованы;\n\n4.2.2. Выявлены признаки нарушения правил Сайта;\n\n4.2.3. Заявка подана анонимно или без подтверждения личности.\n\n4.3 Для оформления запроса на возврат Пользователь обязан:\n\n4.3.1. Обратиться в службу поддержки через канал связи, указанный на Сайте;\n\n4.3.2. Предоставить подтверждение платежа (чек, выписку, ID транзакции);\n\n4.3.3. Пройти процедуру верификации личности (документ, удостоверяющий личность, и, по запросу, подтверждение владения платёжным средством);\n\n4.3.4. Дождаться письменного ответа от Владельца в срок до 10 (десяти) рабочих дней.\n\n4.4 Возврат производится только на то же платёжное средство, с которого была совершена операция. Возврат на счета третьих лиц или иные аккаунты не производится.\n\n4.5 Если Пользователь пополнил баланс, а затем инициировал возврат без законных оснований (в том числе с целью мошенничества или обмана системы), Владелец вправе:\n\n4.5.1. Заблокировать аккаунт без возврата остатка средств;\n\n4.5.2. Передать данные платёжной системе для внесения Пользователя в чёрный список;\n\n4.5.3. Уведомить соответствующие органы в случае подозрения в мошенничестве.\n\n4.6 Операции, совершённые с использованием бонусных средств, промокодов, подарков и кэшбэка, возврату не подлежат. Такие средства считаются израсходованными в момент их начисления.\n\n4.7 При технических ошибках (например, двойном списании средств или сбое API) Пользователь обязан обратиться в службу поддержки в течение 72 (семидесяти двух) часов. По итогам рассмотрения обращения средства могут быть возвращены в полном объёме либо баланс восстановлен вручную.\n\n---\n\n## 5. Пользователю запрещается\n\n5.1 Обходить технические ограничения, установленные на Сайте и в Кейсе; изучать технологию, декомпилировать или дизассемблировать Сайт, Кейс и Личный кабинет, за исключением случаев, прямо предусмотренных законодательством Соединенного Королевства Великобритании и Северной Ирландии;\n\n5.2 Создавать копии экземпляров Сайта, Кейсов и Личного кабинета, а также их внешнего оформления (дизайна);\n\n5.3 Изменять Сайт, Кейсы и Личный кабинет каким бы то ни было способом; совершать действия, направленные на изменение функционирования и работоспособности Сайта, Кейсов и Личного кабинета;\n\n5.4 Предоставлять доступ к Личному кабинету третьему лицу; осуществлять указанные выше действия в отношении любой части Сайта, Кейсов и Личного кабинета.\n\n5.5 Создавать и использовать более одного аккаунта (мультиаккаунтинг).\n\n5.6 Использование и/или распространение уязвимостей Сайта для получения собственной выгоды или в интересах третьих лиц.\n\nК Пользователю, который нарушит условия пунктов 5.1, 5.2, 5.3, 5.4, 5.5, 5.6, на усмотрение администрации Сайта может быть применена блокировка вывода и авторизаций.\n\nВ случае установления умышленных действий или нарушений Пользователем правил Соглашения и/или выявления системной ошибки, вследствие которых Пользователь получил без достаточных на то оснований предмет или дополнительный баланс, Владелец оставляет за собой право в любой момент без объяснения причины забрать предмет, обнулить баланс, который был получен неправомерным путем.\n\n---\n\n## 6. Пользователь посредством Сайта имеет возможность\n\n6.1 Знакомиться с содержанием и характеристиками Инвентаря, выбор которого происходит посредством определенного Кейса, и стоимостью лицензии на использование такого Кейса;\n\n6.2 Приобретать лицензию на использование Кейса и получать соответствующий Инвентарь в порядке, указанном в Соглашении.\n\n6.3 Пользователь посредством Кейса имеет возможность получить один из предоставленных на странице, содержащей Кейс, Инвентарей. Инвентарь для получения Пользователем определяется автоматически посредством использования Кейса.\n\n---\n\n## 7. Пользователь посредством Личного кабинета имеет возможность принять Инвентарь в аккаунт Steam\n\n7.1 С момента получения Инвентаря посредством использования Кейса и его отображением в Личном кабинете, Пользователь имеет возможность принять Инвентарь в аккаунт Steam.\n\n7.2 Приемка Инвентаря в аккаунт Steam осуществляется при условии выполнения Пользователем указанных на Сайте и в Личном кабинете настроек аккаунта Steam и Личного кабинета.\n\n7.3 Для приемки Инвентаря в аккаунт Steam при условии соблюдения требований пункта Соглашения, Пользователь переходит по ссылке «ЗАБРАТЬ», расположенной в Личном кабинете непосредственно в описании такого Инвентаря.\n\n---\n\n## 8. Вознаграждение Владельца\n\n8.1 За предоставленное Владельцем право использования Кейса Пользователь выплачивает лицензионное вознаграждение в размере, указанном на Сайте и соответствующей странице Кейса.\n\n8.2 Указанное в пункте 8.1 Соглашения лицензионное вознаграждение выплачивается Пользователем из средств, заранее переданных Владельцу посредством платежного сервиса, информация о котором доступна Пользователю в момент оплаты. Сумма заранее переданных средств отображается в Личном кабинете. Передача средств Владельцу в счет оплаты указанного в пункте 8.1 Соглашения лицензионного вознаграждения осуществляется Пользователем способом, в порядке и по правилам, указанным на соответствующей странице Сайта, с учетом особенностей и требований, устанавливаемых соответствующим платежным сервисом, привлеченным Владельцем для осуществления расчетов.\n\n8.3 Моментом выплаты указанного в пункте 8.1 Соглашения лицензионного вознаграждения является момент списания соответствующей суммы средств, заранее переданных Владельцу, о чем Пользователь информируется соответствующим изменением баланса в Личном кабинете.\n\n---\n\n## 9. Персональные данные\n\n9.1 Пользователь дает свое согласие Владельцу на обработку информации, в том числе персональных данных Пользователя, предоставленных при использовании Сайта, а именно данных, указанных в аккаунте Пользователя в Steam.\n\n9.2 Обработка персональных данных означает запись, систематизацию, накопление, хранение, корректировку (обновление, изменение), извлечение, использование, передачу (распространение, предоставление, доступ), в том числе трансграничную, обезличивание, блокирование, удаление, уничтожение персональных данных, не относящихся к специальным категориям персональных данных, на обработку которых, согласно действующему законодательству, требуется письменное согласие Пользователя.\n\n9.3 Обработка персональных данных производится в целях исполнения Сторонами обязательств по Соглашению, регистрации Пользователя на Сайте, приобретения лицензии на использование Кейса, получения Инвентаря, направления на адрес электронной почты Пользователя сообщений информационного и иного характера.\n\n9.4 Пользователь может в любое время отозвать согласие на обработку персональных данных, направив Владельцу соответствующее письменное уведомление на адрес, указанный в пункте 1.1 Соглашения, заказным письмом с уведомлением о вручении. При этом Пользователь понимает, что такой отзыв означает прекращение действия Соглашения.\n\n9.5 Владелец вправе продолжить обработку персональных данных Пользователя в предусмотренных законом случаях.\n\n9.6 Дополнительные или иные положения в отношении обработки персональных данных могут содержаться в соответствующем документе, размещенном или размещаемом на Сайте. В случае противоречия положений такого документа положениям настоящего раздела применяются положения документа.\n\n9.7 Пользователь дает согласие на получение рекламных материалов от Владельца, его аффилированных лиц либо от иных лиц по поручению Владельца на адрес электронной почты, указанный Пользователем при регистрации в аккаунте Steam. Согласие на получение рекламных материалов может быть отозвано Пользователем в любое время путем направления Владельцу соответствующего письменного уведомления на адрес, указанный в пункте 1.1 Соглашения, либо путем совершения действий, указанных в сообщениях (электронных письмах), содержащих такие материалы.\n\n---\n\n## 10. Ограничение ответственности\n\n10.1 Владелец не отвечает за убытки Пользователя, возникшие в результате неправомерных действий третьих лиц, в том числе связанных с неправомерным доступом к Личному кабинету. Владелец не несет ответственности за убытки, причиненные Пользователю в результате разглашения третьим лицам учетных данных, необходимых для доступа к Личному кабинету, произошедшего не по вине Владельца.\n\n10.2 Владелец не является правообладателем объектов Инвентаря, не определяет порядок использования и функционирования Инвентаря. В отношении Инвентаря Пользователь руководствуется лицензионным соглашением Steam, доступным на момент составления редакции Соглашения по адресу http://store.steampowered.com/subscriber_agreement/russian/.\n\n10.3 Владелец не предоставляет программные средства для использования Инвентаря по прямому назначению на устройстве Пользователя. Такие программные средства Пользователь приобретает и/или устанавливает на свое устройство самостоятельно. Сайт и его программные средства, в том числе Личный кабинет и Кейсы, предоставляются «Как есть». На Пользователе лежит риск использования Сайта. Владелец, операторы проводной и беспроводной связи, по сетям которых предоставляется доступ к Сайту, аффилированные лица, поставщики, агенты Владельца не предоставляют каких бы то ни было гарантий в отношении Сайта.\n\n10.4 Владелец не гарантирует, что Сайт, Кейсы и Личный кабинет соответствуют требованиям Пользователя, что доступ к Сайту, Кейсам и Личному кабинету будет предоставляться непрерывно, быстро, надежно и без ошибок. Программно-аппаратные ошибки, как на стороне Владельца, так и на стороне Пользователя, приведшие к невозможности получения Пользователем доступа к Сайту и/или Кейсу, и/или Личному кабинету, являются обстоятельствами непреодолимой силы и основанием освобождения от ответственности за неисполнение обязательств Владельца по Соглашению.\n\n10.5 Владелец не отвечает за продажу скина системой, если он не был выведен и лежал в инвентаре 12 или более часов. Средства за продажу начисляются на баланс Сайта.\n\n10.6 Владелец не отвечает за убытки в случае, если отмена обмена была осуществлена со стороны Пользователя; в таком случае Пользователь теряет скины, полученные с проекта dogdrop.io за предыдущие 7 дней.\n\n10.7 Вывод скинов возможен только на аккаунт, с которого они были получены, без исключений.\n\n10.8 Если на аккаунте Steam установлена блокировка обменов, Владелец не несет ответственности за невозможность вывода в соответствии с пунктом 10.7.\n\n---\n\n## 11. Порядок разрешения споров\n\n11.1 Все споры, разногласия и претензии, которые могут возникнуть в связи с исполнением, расторжением или признанием недействительным Соглашения, Стороны будут стремиться решить путем переговоров. Сторона, у которой возникли претензии и/или разногласия, направляет другой Стороне сообщение с указанием возникших претензий и/или разногласий в соответствии с пунктом 12.2 Соглашения.\n\n11.2 В случае если ответ на сообщение не будет получен направившей сообщение Стороной в течение 30 (тридцати) рабочих дней с даты направления соответствующего сообщения, либо если Стороны не придут к соглашению по возникшим претензиям и/или разногласиям, спор подлежит разрешению в судебном порядке по месту нахождения Владельца.\n\n---\n\n## 12. Заключительные положения\n\n12.1 Настоящим Стороны подтверждают, что при исполнении (изменении, дополнении, прекращении) Соглашения, а также при ведении переписки по указанным вопросам, допускается использование аналогов собственноручной подписи Сторон. Стороны подтверждают, что все уведомления, сообщения, соглашения и документы в рамках исполнения Сторонами обязательств, возникших из Соглашения, подписанные аналогами собственноручной подписи Сторон, имеют юридическую силу и обязательны для исполнения Сторонами. Под аналогами собственноручной подписи понимаются уполномоченные адреса электронной почты и учетные данные к Личному кабинету.\n\n12.2 Стороны признают, что все уведомления, сообщения, соглашения, документы и письма, направленные с использованием уполномоченных адресов электронной почты и Личного кабинета, считаются направленными и подписанными Сторонами, кроме случаев, когда в таких письмах прямо не указано обратное.\n\nУполномоченными адресами электронной почты Сторон признаются:\n- для Владельца: support@dogdrop.io\n- для Пользователя: адрес электронной почты, указанный при регистрации аккаунта в Steam.\n\n12.3 Стороны обязуются обеспечивать конфиденциальность сведений и информации, необходимых для доступа к уполномоченным адресам электронной почты и Личному кабинету, не допускать разглашение такой информации и передачу третьим лицам. Стороны самостоятельно определяют порядок ограничения доступа к такой информации.\n\n12.4 При использовании уполномоченных адресов электронной почты, до момента получения от второй Стороны информации о нарушении режима конфиденциальности, все действия и документы, совершенные и направленные с помощью уполномоченного адреса электронной почты второй Стороны, даже если такие действия и документы были совершены и направлены иными лицами, считаются совершенными и направленными такой второй Стороной. В этом случае права и обязанности, а также ответственность наступают у такой второй Стороны.\n\n12.5 При использовании Личного кабинета, до момента получения от Пользователя информации о нарушении режима конфиденциальности, все действия и документы, совершенные и направленные с помощью Личного кабинета, даже если такие действия и документы были совершены и направлены иными лицами, считаются совершенными и направленными Пользователем. В этом случае права и обязанности, а также ответственность наступают у Пользователя.\n\n---\n\n## 13. Изменение условий Соглашения\n\n13.1 Владелец вправе в одностороннем порядке изменять условия Соглашения, при этом такие изменения вступают в силу в момент опубликования новой версии Соглашения в сети Интернет по адресу https://dogdrop.io/terms-of-service.\n\n13.2 Продолжение использования функций Сайта будет означать согласие Пользователя с условиями новой версии Соглашения. Если Пользователь не согласен с условиями новой версии Соглашения, он прекращает пользоваться Сайтом.\n\nВо всем остальном, что не урегулировано Соглашением, Стороны руководствуются действующим законодательством автономного острова Анжуан (также известного как Ндзуани), который входит в состав Союза Коморских Островов.","ОсОО «НОВАПЭЙ», Адрес компании: Кыргызская республика, Бишкек, Свердловский район, ул Киевская 62; Номер ОГРН: 175671-3301-ООО, ИНН: 9909710276","support@dogdrop.io","Данная страница информирует вас о нашей политике сбора, использования и раскрытия личной информации, которую мы получаем от пользователей сайта. Ваша личная информация используется для улучшения сайта. Используя Сайт, вы соглашаетесь на сбор и использование информации в соответствии с данной политикой.\n\n## СБОР И ИСПОЛЬЗОВАНИЕ ИНФОРМАЦИИ\n\nПри использовании нашего сайта мы можем попросить вас предоставить нам определенную личную информацию, которая может быть использована для связи или идентификации вас. Лично идентифицируемая информация может включать, но не ограничиваться вашим именем (\"Личная информация\").\n\nИнформация, которую мы запрашиваем, может быть связана с контактной информацией, а также демографической информацией. Мы будем использовать вашу личную информацию в наших законных интересах для ответа на ваши запросы, для отправки вам информации, для выполнения каких-либо договорных обязательств перед вами, в исследовательских целях, для отправки вам маркетинговой информации о наших товарах, услугах и связанных с ними возможностях, а также в других разумных целях на основании вашего утвердительного согласия.\n\nТакже мы собираем информацию, которую ваш браузер отправляет при каждом посещении нашего Сайта (\"Данные журнала\"). Данный журнал собирает административную информацию, адрес интернет-протокола (\"IP\") вашего компьютера, тип браузера, версия браузера, страницы нашего Сайта, которые вы посещаете, время и дата вашего посещения, время, проведенное на этих страницах, и другие статистические данные.\n\nМы периодически проверяем собранную нами Личную информацию, чтобы определить ее точность и возможность ее удаления. Хотим вас проинформировать, что в некоторых случаях мы можем проводить исследования безопасности с целью подтверждения вашей личности, возраста, а также других регистрационных данных, предоставленных вами, и проверки использования вами Веб-сайта и ваших финансовых операций, чтобы убедиться в отсутствии потенциального нарушения Наших положений и условий и/или применимого законодательства.\n\n## ПОЛИТИКА ИСПОЛЬЗОВАНИЯ ФАЙЛОВ COOKIE И СВЯЗАННЫХ СЕРВИСОВ\n\n### О данной политике в отношении файлов Cookie\n\nДля улучшения качества наших услуг и предоставления вам релевантного контента мы используем такие технологии, как файлы cookie, а также информацию, содержащуюся в них. Если вам нужна дополнительная информация о том, как мы защищаем ваши персональные данные, пожалуйста, ознакомьтесь с нашей Политикой конфиденциальности.\n\nПо умолчанию мы предпочитаем использовать другие технические решения, чтобы вы могли получить доступ к нашему веб-сайту и использовать его функциональность. Однако, как указано выше, если настройки вашего браузера не позволяют хранить определенную информацию, мы можем использовать только файлы cookie, чтобы предоставить вам доступ к использованию его функциональности. Однако, как указано выше, если настройки вашего браузера не позволяют хранить определенную информацию, мы можем использовать только файлы cookie, чтобы предоставить вам доступ к сайту и открытию кейсов.\n\n### Что такое Cookie?\n\nФайлы cookie — это текстовые файлы, которые содержат небольшое количество информации, которая отправляется на ваш компьютер, смартфон или другое устройство при посещении веб-сайта. Файлы cookie обычно не содержат информации, которая позволяет нам идентифицировать вас, но личная информация, которую мы можем иметь о вас, может быть связана с информацией, полученной от них, для предоставления услуг для доступа к сайту и открытию кейсов.\n\n### Какие файлы cookie мы используем и как мы их используем?\n\n**Необходимые файлы cookie** — эти файлы необходимы для работы нашего веб-сайта. Они включают: ключ пользовательской сессии, настройки, промо-код. Это временный ключ, выдаваемый пользователю после успешной авторизации. Эти файлы cookie используются для того, чтобы обеспечить безопасный доступ к услугам.\n\n### Как изменить настройки файлов cookie и заблокировать их?\n\nЕсли вы хотите изменить настройки файлов cookie (включая их блокировку или остановку их использования), вы можете сделать это, удалив существующие файлы cookie или изменив настройки конфиденциальности вашего браузера. Однако, как указано выше, если из-за настроек вашего устройства или браузера мы не можем использовать другие технические решения для хранения соответствующей информации, перезапуск или удаление файлов cookie может привести к вашей неспособности получить доступ к сайту и открытию кейсов.\n\n### Изменения в данной политике в отношении файлов Cookie\n\nМы можем обновить эту политику время от времени. Если мы внесем существенные изменения, мы уведомим вас, но пожалуйста, проверяйте эту политику регулярно, чтобы убедиться, что вы знакомы с текущей версией.\n\n## ЗАЩИТА ИНФОРМАЦИИ\n\nБезопасность вашей личной информации очень важна для нас, но помните, что ни один способ передачи через Интернет или электронный способ хранения данных не гарантирует полной безопасности. Хотя мы стремимся использовать коммерчески приемлемые средства для защиты вашей Личной информации, мы не можем гарантировать ее абсолютную безопасность.\n\n## ВАШИ ПРАВА\n\nУ вас есть права в отношении вашей персональной информации: Право на получение информации о том, как мы обрабатываем ваши данные, а также дополнительно копию ваших персональных данных; Право на исправление информации о вас, имеющейся в нашем распоряжении, если данная информация противоречит действительности; Право на доступ и изучение вашей личной информации, которая находится в нашем распоряжении; Право на удаление, ограничение или \"приостановку\" использования вашей Персональной информации (в исключительных случаях).\n\n## СОГЛАСИЕ НА ОБРАБОТКУ ДАННЫХ\n\nСогласие на обработку данных должно быть дано в позитивной и утвердительной форме физическими лицами, которые предоставляют свои персональные данные организациям. После предоставления ваших персональных данных на нашем сайте вы должны принять условия и положения соглашения.\n\nВаши персональные данные не будут раскрываться третьим лицам, за исключением случаев, когда такое раскрытие необходимо для обработки ваших запросов, проведения процедур верификации или если это требуется по закону.\n\nЧто касается маркетинговой информации и сообщений, вы оставляете за собой право отказаться от получения таких сообщений. Также вы вправе отказаться от маркетинга в любое время, если вы не заинтересованы в получении наших маркетинговых информационных сообщений.\n\n## БЕЗОПАСНОСТЬ\n\nПросим обратить ваше внимание, что наша компания полностью осознает важность информационной безопасности и методов, необходимых для защиты информации. Мы храним всю полученную от вас Личную информацию в защищенной базе данных в нашей защищенной сети и под активным ведущим программным обеспечением безопасности.\n\n## КОНТАКТЫ\n\nВопросы, комментарии и запросы относительно этой политики в отношении файлов cookie и сервисов для доступа к сайту и открытию кейсов, а также если вы хотите обновить или удалить ваши личные данные, или у вас есть вопросы по поводу данной политики конфиденциальности, пожалуйста, свяжитесь с нами по электронной почте:\n\n**support@dogdrop.io**","2026-05-09T14:18:35.364+00:00","SiteContent",{"Box":28},[29],{"__typename":30,"id":31,"name":32,"nameI18n":33,"type":35,"openCount":36,"price":37,"image":38,"limitUsed":39,"limitTotal":40,"minDailyDeposit":40,"categoryId":41,"slug":42,"isDisabled":43,"isAllInCase":43,"BoxAssets":44},"Box",144,"История",{"EN":34,"RU":32},"History","Default",4964,5000,"/public/boxes/box-c1edd2c7-4eb3-4560-9776-046260f68e9d.png",0,null,62,"history",false,[45,61,77,87,97,109,123,134,145,156,166,177,190,201,209,217,228,238,248,258,268],{"__typename":46,"Asset":47},"BoxAsset",{"__typename":48,"id":49,"type":50,"name":51,"image":52,"price":53,"rarity":54,"weapon":55,"weaponI18n":56,"quality":57,"skinName":58,"skinNameI18n":59,"phase":40,"isStatTrak":43,"isSouvenir":43},"Asset",1697,"SniperRifle","AWP | Safari Mesh (Field-Tested)","https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwiYbf7jJk4ve9YJt5If6sA2KUyPt7_rBqHHnhzEh-tzuAzt-vJ3KRbQ8iCpB3RuAMsRLsloeyMujg71TYjoNbjXKpJEJ03hs",11.05,"IndustrialGrade","AWP",{"en":55},"FieldTested","Safari Mesh",{"en":58,"ru":60},"Африканская сетка",{"__typename":46,"Asset":62},{"__typename":48,"id":63,"type":64,"name":65,"image":66,"price":67,"rarity":68,"weapon":69,"weaponI18n":70,"quality":73,"skinName":74,"skinNameI18n":75,"phase":40,"isStatTrak":43,"isSouvenir":43},1791,"Knife","★ Bayonet | Lore (Minimal Wear)","https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLzn4_v8ydP0PG7V6ZsOf-dC3OvzeFktd5lRi67gVMj5GnXzt__JH-SawdyDJF1ROcCu0K5xNOxZeqx5AOI2oNGnnn23ylJ8G81tNZRAs3w",24027.5,"Covert","Bayonet",{"en":71,"ru":72},"★ Bayonet","★ Штык-нож","MinimalWear","Lore",{"en":74,"ru":76},"Легенды",{"__typename":46,"Asset":78},{"__typename":48,"id":79,"type":64,"name":80,"image":81,"price":82,"rarity":68,"weapon":69,"weaponI18n":40,"quality":83,"skinName":84,"skinNameI18n":85,"phase":40,"isStatTrak":43,"isSouvenir":43},1714,"★ Bayonet | Doppler (Factory New)","https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLzn4_v8ydP0POjV7dsMOCbB3WV_uN3ouNlSiCpkBkYvzSCkpu3d3_FaFUnXpRwEO4O50G5xoW1Y7zn5wLe3oxBxHn6jiwf7XposO8LBb1lpPPeBvHrwA",29458.34,"FactoryNew","Doppler",{"en":84,"ru":86},"Волны",{"__typename":46,"Asset":88},{"__typename":48,"id":89,"type":50,"name":90,"image":91,"price":92,"rarity":68,"weapon":55,"weaponI18n":93,"quality":83,"skinName":94,"skinNameI18n":95,"phase":40,"isStatTrak":43,"isSouvenir":43},1341,"AWP | Lightning Strike (Factory New)","https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwiYbf_C9k4_upYLBjKf6UMWaH0dF6ueZhW2frwU1_sW2EmNyvc32RZwMpCpcjQ-EJ4xbtmt3gYezk4wzb3tpAy3mrkGoXubsGIfVN",34731.49,{"en":55},"Lightning Strike",{"en":94,"ru":96},"Удар молнии",{"__typename":46,"Asset":98},{"__typename":48,"id":99,"type":100,"name":101,"image":102,"price":103,"rarity":68,"weapon":104,"weaponI18n":105,"quality":57,"skinName":106,"skinNameI18n":107,"phase":40,"isStatTrak":43,"isSouvenir":43},1057,"Rifle","AUG | Akihabara Accept (Field-Tested)","https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwi5Hf_jdk7vynZaFSIeWUMWqVxedjva9tF3vrzU534GuDmIuucHiXPAN2X5YmFOZeuxDumtThZbm25wyLjYtB02yg2e7GeIHp",36530.39,"AUG",{"en":104},"Akihabara Accept",{"en":106,"ru":108},"Акихабара",{"__typename":46,"Asset":110},{"__typename":48,"id":111,"type":64,"name":112,"image":113,"price":114,"rarity":68,"weapon":115,"weaponI18n":116,"quality":119,"skinName":120,"skinNameI18n":121,"phase":40,"isStatTrak":43,"isSouvenir":43},6877,"★ M9 Bayonet | Case Hardened (Well-Worn)","https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1Wts2sab1iLvWHMWaB_uF_vORtcCS2kRQyvnPTwtegdSqUOwVxWcEjQu9b4BGxwdPuM7_g5VTe2ItMyC6vh3gf6SY__a9cBjqDXp7k",36789.53,"M9 Bayonet",{"en":117,"ru":118},"★ M9 Bayonet","★ Штык-нож M9","WellWorn","Case Hardened",{"en":120,"ru":122},"Поверхностная закалка",{"__typename":46,"Asset":124},{"__typename":48,"id":125,"type":100,"name":126,"image":127,"price":128,"rarity":68,"weapon":129,"weaponI18n":130,"quality":83,"skinName":131,"skinNameI18n":132,"phase":40,"isStatTrak":43,"isSouvenir":43},654,"AK-47 | Vulcan (Factory New)","https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwlcK3wiFO0POlPPNSMuWRDGKC_uJ_t-l9AXCxxEh14zjTztivci2ePQZ2W8NzTecD4BKwloLiYeqxtAOIj9gUyyngznQeF7I6QE8",40902.59,"AK-47",{"en":129},"Vulcan",{"en":131,"ru":133},"Вулкан",{"__typename":46,"Asset":135},{"__typename":48,"id":136,"type":100,"name":137,"image":138,"price":139,"rarity":68,"weapon":129,"weaponI18n":140,"quality":141,"skinName":142,"skinNameI18n":143,"phase":40,"isStatTrak":43,"isSouvenir":43},718,"AK-47 | Fire Serpent (Battle-Scarred)","https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwlcK3wiFO0PSneqF-JeKDC2mE_u995LZWTTuygxIYuziEjJa3cniSPQVxDcZ2ReNZtBOwkIHvPr_l4lTWitgRzyqqiHkcvC9s5rtRVb1lpPPqTLzIAg",43099.23,{"en":129},"BattleScarred","Fire Serpent",{"en":142,"ru":144},"Огненный змей",{"__typename":46,"Asset":146},{"__typename":48,"id":147,"type":64,"name":148,"image":149,"price":150,"rarity":68,"weapon":151,"weaponI18n":152,"quality":119,"skinName":74,"skinNameI18n":155,"phase":40,"isStatTrak":43,"isSouvenir":43},5233,"★ Butterfly Knife | Lore (Well-Worn)","https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1Z-ua6bbZrLOmsDXKvw_tipOR7SSWqqhEooTi6l4r9KD7KcAYnC5V5EbEItxDqwdDhYurntQOKgoJGmHmoiXlN5yw9tb4CV_cn8qDJz1aWe-z5ekc",43309.15,"Butterfly Knife",{"en":153,"ru":154},"★ Butterfly Knife","★ Нож-бабочка",{"en":74,"ru":76},{"__typename":46,"Asset":157},{"__typename":48,"id":158,"type":50,"name":159,"image":160,"price":161,"rarity":68,"weapon":55,"weaponI18n":162,"quality":83,"skinName":163,"skinNameI18n":164,"phase":40,"isStatTrak":43,"isSouvenir":43},1321,"AWP | Fade (Factory New)","https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwiYbf_CNk7uW-V6JsJPWsAm6Xyfo45-c5GXDnwB534DuEwtuoIHOfaAYiAsYjF-QItUaxmoC0MO_h5ALcjJUFk3sEzfdk4w",45974.86,{"en":55},"Fade",{"en":163,"ru":165},"Градиент",{"__typename":46,"Asset":167},{"__typename":48,"id":168,"type":100,"name":169,"image":170,"price":171,"rarity":68,"weapon":172,"weaponI18n":173,"quality":119,"skinName":174,"skinNameI18n":175,"phase":40,"isStatTrak":43,"isSouvenir":43},8999,"M4A1-S | Welcome to the Jungle (Well-Worn)","https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL8ypexwjFS4_ega6F_H_OGMWrEwL9Jo-9oRCyMmBgjuiiI1Nf4d3-SaA91XsQjQrRbsBW_ktK0ZL_msQWP3YxNyCr7hntN7n044LscEf1yz2S0J9E",49045.34,"M4A1-S",{"en":172},"Welcome to the Jungle",{"en":174,"ru":176},"Добро пожаловать в джунгли",{"__typename":46,"Asset":178},{"__typename":48,"id":179,"type":64,"name":180,"image":181,"price":182,"rarity":68,"weapon":183,"weaponI18n":184,"quality":83,"skinName":187,"skinNameI18n":188,"phase":40,"isStatTrak":43,"isSouvenir":43},8204,"★ Talon Knife | Slaughter (Factory New)","https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1M5vahf6lsK_WBMWad_vRzsvNocCW6khUz_W-Gy4n9cC3BOwIhA5t2ELFbuhm8x9LhYevq5AzZ3tkUmyr42HtIvXp1o7FVC_3pdDk",52643.14,"Talon Knife",{"en":185,"ru":186},"★ Talon Knife","★ Коготь","Slaughter",{"en":187,"ru":189},"Убийство",{"__typename":46,"Asset":191},{"__typename":48,"id":192,"type":64,"name":193,"image":194,"price":195,"rarity":68,"weapon":196,"weaponI18n":197,"quality":73,"skinName":74,"skinNameI18n":200,"phase":40,"isStatTrak":43,"isSouvenir":43},6579,"★ Karambit | Lore (Minimal Wear)","https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1Q7uCvZaZkNM-QG1ibwPx3vd5lQDu2qhEutDWR1IqrIHLCZlUmDJYlTLFb50HuwdyxPu2w4lCKjI5HniT2jS1PuCxj5e0cEf1y9ZCADXU",61118.35,"Karambit",{"en":198,"ru":199},"★ Karambit","★ Керамбит",{"en":74,"ru":76},{"__typename":46,"Asset":202},{"__typename":48,"id":203,"type":64,"name":204,"image":205,"price":206,"rarity":68,"weapon":115,"weaponI18n":207,"quality":83,"skinName":163,"skinNameI18n":208,"phase":40,"isStatTrak":43,"isSouvenir":43},6808,"★ M9 Bayonet | Fade (Factory New)","https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1Wts2sab1iLvWHMWaR_uh3tORWQyC0nQlp4znQytr6cnjFbg8oC8BzRrQK50S-lNDgP-_r5wWP3t5CyX37jCIb7DErvbiJu9Hv_g",66251.89,{"en":117,"ru":118},{"en":163,"ru":165},{"__typename":46,"Asset":210},{"__typename":48,"id":211,"type":64,"name":212,"image":213,"price":214,"rarity":68,"weapon":196,"weaponI18n":215,"quality":57,"skinName":187,"skinNameI18n":216,"phase":40,"isStatTrak":43,"isSouvenir":43},6526,"★ Karambit | Slaughter (Field-Tested)","https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1Q7uCvZaZkNM-SA1iKxOxksd5kSi26gBBpsjmEnIquJS2eagB1A5F3RrRYtBS9ktGzNbvhtg3b2I5Anyj-jH9NvzErvbizZcWkvw",72774.53,{"en":198,"ru":199},{"en":187,"ru":189},{"__typename":46,"Asset":218},{"__typename":48,"id":219,"type":100,"name":220,"image":221,"price":222,"rarity":68,"weapon":129,"weaponI18n":223,"quality":141,"skinName":224,"skinNameI18n":225,"phase":40,"isStatTrak":43,"isSouvenir":227},811,"Souvenir AK-47 | Gold Arabesque (Battle-Scarred)","https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwlcK3wiVI0POlPPNSJ_-fCliR0-90tfJ4WiyMnRgmpSTLwt-tJ3mTaFMjXJp3TOBb5BHpwIbmYuLk5wbbj99DzHn4ii1Buns95_FCD_QgH1PjwA",73646.35,{"en":129},"Gold Arabesque",{"en":224,"ru":226},"Золотая арабеска",true,{"__typename":46,"Asset":229},{"__typename":48,"id":230,"type":64,"name":231,"image":232,"price":233,"rarity":68,"weapon":151,"weaponI18n":234,"quality":73,"skinName":235,"skinNameI18n":236,"phase":40,"isStatTrak":43,"isSouvenir":43},5241,"★ Butterfly Knife | Autotronic (Minimal Wear)","https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1Z-ua6bbZrLOmsCXSvw_tipOR7SSWqqhwypzKRiID3KCj4Ml93UtZuROIDtUawltG1N-Pj4gaMg98Xyy2q2CxN63k54uwHBfd0-_GEhwHBOap9v8dVISN0PQ",75888.2,{"en":153,"ru":154},"Autotronic",{"en":235,"ru":237},"Автотроника",{"__typename":46,"Asset":239},{"__typename":48,"id":240,"type":50,"name":241,"image":242,"price":243,"rarity":68,"weapon":55,"weaponI18n":244,"quality":57,"skinName":245,"skinNameI18n":246,"phase":40,"isStatTrak":43,"isSouvenir":43},1588,"AWP | Desert Hydra (Field-Tested)","https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwiYbf-jFk7uW-V6x0JOKSMWqVxedjva86Fy_hzEsh4m3XmYr4IyrBPAAjCMR3E-8P4RftlYbgYrzn4wHegt1H02yg2UX7uTC-",76099.12,{"en":55},"Desert Hydra",{"en":245,"ru":247},"Пустынная гидра",{"__typename":46,"Asset":249},{"__typename":48,"id":250,"type":64,"name":251,"image":252,"price":253,"rarity":68,"weapon":115,"weaponI18n":254,"quality":73,"skinName":255,"skinNameI18n":256,"phase":40,"isStatTrak":43,"isSouvenir":43},6821,"★ M9 Bayonet | Marble Fade (Minimal Wear)","https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL6kJ_m-B1Wts2sab1iLvWHMWad_uN3ouNlSha1lBkijDGMnYftb3OTbVRyD8Z1RrNctkS6kobkZLzi7gTW2NpFxH33hi9Nuno65uxXAqs7uvqA7lyFHH4",87759.32,{"en":117,"ru":118},"Marble Fade",{"en":255,"ru":257},"Мраморный градиент",{"__typename":46,"Asset":259},{"__typename":48,"id":260,"type":50,"name":261,"image":262,"price":263,"rarity":68,"weapon":55,"weaponI18n":264,"quality":57,"skinName":265,"skinNameI18n":266,"phase":40,"isStatTrak":43,"isSouvenir":43},1568,"AWP | The Prince (Field-Tested)","https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwiYbf-jFk7uW-V6FjIf2WAlidxOp_pewnGnm2lElw5m6DzdypIn6RPFQgX5Z1QrEP5Ea-lobhNL7rtFTZi4xCyDK-0H06XqXEew",137258.65,{"en":55},"The Prince",{"en":265,"ru":267},"Принц",{"__typename":46,"Asset":269},{"__typename":48,"id":270,"type":50,"name":271,"image":272,"price":273,"rarity":68,"weapon":55,"weaponI18n":274,"quality":57,"skinName":275,"skinNameI18n":276,"phase":40,"isStatTrak":43,"isSouvenir":227},1533,"Souvenir AWP | Dragon Lore (Field-Tested)","https://community.akamai.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwiYbf_jdk4veqYaF7IfysCnWRxuF4j-B-Xxa-kBkupjDLw96pcX6TZg5yCZJ5TbNZtxjtwNS2NemztgDbidoQyH-sjCga6no-6_FCD_QEyQmfGQ",642543.17,{"en":55},"Dragon Lore",{"en":275,"ru":277},"История о драконе",{},{"Asset:1697":280,"Asset:1791":281,"Asset:1714":282,"Asset:1341":283,"Asset:1057":284,"Asset:6877":285,"Asset:654":286,"Asset:718":287,"Asset:5233":288,"Asset:1321":289,"Asset:8999":290,"Asset:8204":291,"Asset:6579":292,"Asset:6808":293,"Asset:6526":294,"Asset:811":295,"Asset:5241":296,"Asset:1588":297,"Asset:6821":298,"Asset:1568":299,"Asset:1533":300,"Box:144":301,"ROOT_QUERY":366},["null","__typename",48,"id",49,"type",50,"name",51,"image",52,"price",53,"rarity",54,"weapon",55,"weaponI18n",56,"quality",57,"skinName",58,"skinNameI18n",59,"phase",40,"isStatTrak",43,"isSouvenir",43],["null","__typename",48,"id",63,"type",64,"name",65,"image",66,"price",67,"rarity",68,"weapon",69,"weaponI18n",70,"quality",73,"skinName",74,"skinNameI18n",75,"phase",40,"isStatTrak",43,"isSouvenir",43],["null","__typename",48,"id",79,"type",64,"name",80,"image",81,"price",82,"rarity",68,"weapon",69,"weaponI18n",40,"quality",83,"skinName",84,"skinNameI18n",85,"phase",40,"isStatTrak",43,"isSouvenir",43],["null","__typename",48,"id",89,"type",50,"name",90,"image",91,"price",92,"rarity",68,"weapon",55,"weaponI18n",93,"quality",83,"skinName",94,"skinNameI18n",95,"phase",40,"isStatTrak",43,"isSouvenir",43],["null","__typename",48,"id",99,"type",100,"name",101,"image",102,"price",103,"rarity",68,"weapon",104,"weaponI18n",105,"quality",57,"skinName",106,"skinNameI18n",107,"phase",40,"isStatTrak",43,"isSouvenir",43],["null","__typename",48,"id",111,"type",64,"name",112,"image",113,"price",114,"rarity",68,"weapon",115,"weaponI18n",116,"quality",119,"skinName",120,"skinNameI18n",121,"phase",40,"isStatTrak",43,"isSouvenir",43],["null","__typename",48,"id",125,"type",100,"name",126,"image",127,"price",128,"rarity",68,"weapon",129,"weaponI18n",130,"quality",83,"skinName",131,"skinNameI18n",132,"phase",40,"isStatTrak",43,"isSouvenir",43],["null","__typename",48,"id",136,"type",100,"name",137,"image",138,"price",139,"rarity",68,"weapon",129,"weaponI18n",140,"quality",141,"skinName",142,"skinNameI18n",143,"phase",40,"isStatTrak",43,"isSouvenir",43],["null","__typename",48,"id",147,"type",64,"name",148,"image",149,"price",150,"rarity",68,"weapon",151,"weaponI18n",152,"quality",119,"skinName",74,"skinNameI18n",155,"phase",40,"isStatTrak",43,"isSouvenir",43],["null","__typename",48,"id",158,"type",50,"name",159,"image",160,"price",161,"rarity",68,"weapon",55,"weaponI18n",162,"quality",83,"skinName",163,"skinNameI18n",164,"phase",40,"isStatTrak",43,"isSouvenir",43],["null","__typename",48,"id",168,"type",100,"name",169,"image",170,"price",171,"rarity",68,"weapon",172,"weaponI18n",173,"quality",119,"skinName",174,"skinNameI18n",175,"phase",40,"isStatTrak",43,"isSouvenir",43],["null","__typename",48,"id",179,"type",64,"name",180,"image",181,"price",182,"rarity",68,"weapon",183,"weaponI18n",184,"quality",83,"skinName",187,"skinNameI18n",188,"phase",40,"isStatTrak",43,"isSouvenir",43],["null","__typename",48,"id",192,"type",64,"name",193,"image",194,"price",195,"rarity",68,"weapon",196,"weaponI18n",197,"quality",73,"skinName",74,"skinNameI18n",200,"phase",40,"isStatTrak",43,"isSouvenir",43],["null","__typename",48,"id",203,"type",64,"name",204,"image",205,"price",206,"rarity",68,"weapon",115,"weaponI18n",207,"quality",83,"skinName",163,"skinNameI18n",208,"phase",40,"isStatTrak",43,"isSouvenir",43],["null","__typename",48,"id",211,"type",64,"name",212,"image",213,"price",214,"rarity",68,"weapon",196,"weaponI18n",215,"quality",57,"skinName",187,"skinNameI18n",216,"phase",40,"isStatTrak",43,"isSouvenir",43],["null","__typename",48,"id",219,"type",100,"name",220,"image",221,"price",222,"rarity",68,"weapon",129,"weaponI18n",223,"quality",141,"skinName",224,"skinNameI18n",225,"phase",40,"isStatTrak",43,"isSouvenir",227],["null","__typename",48,"id",230,"type",64,"name",231,"image",232,"price",233,"rarity",68,"weapon",151,"weaponI18n",234,"quality",73,"skinName",235,"skinNameI18n",236,"phase",40,"isStatTrak",43,"isSouvenir",43],["null","__typename",48,"id",240,"type",50,"name",241,"image",242,"price",243,"rarity",68,"weapon",55,"weaponI18n",244,"quality",57,"skinName",245,"skinNameI18n",246,"phase",40,"isStatTrak",43,"isSouvenir",43],["null","__typename",48,"id",250,"type",64,"name",251,"image",252,"price",253,"rarity",68,"weapon",115,"weaponI18n",254,"quality",73,"skinName",255,"skinNameI18n",256,"phase",40,"isStatTrak",43,"isSouvenir",43],["null","__typename",48,"id",260,"type",50,"name",261,"image",262,"price",263,"rarity",68,"weapon",55,"weaponI18n",264,"quality",57,"skinName",265,"skinNameI18n",266,"phase",40,"isStatTrak",43,"isSouvenir",43],["null","__typename",48,"id",270,"type",50,"name",271,"image",272,"price",273,"rarity",68,"weapon",55,"weaponI18n",274,"quality",57,"skinName",275,"skinNameI18n",276,"phase",40,"isStatTrak",43,"isSouvenir",227],["null","__typename",30,"id",31,"name",32,"nameI18n",33,"type",35,"openCount",36,"price",37,"image",38,"limitUsed",39,"limitTotal",40,"minDailyDeposit",40,"categoryId",41,"slug",42,"isDisabled",43,"isAllInCase",43,"BoxAssets({\"order_by\":[{\"Asset\":{\"rarity\":\"asc\"}},{\"Asset\":{\"price\":\"asc\"}}]})",302],[303,306,309,312,315,318,321,324,327,330,333,336,339,342,345,348,351,354,357,360,363],["null","__typename",46,"Asset",304],{"__ref":305},"Asset:1697",["null","__typename",46,"Asset",307],{"__ref":308},"Asset:1791",["null","__typename",46,"Asset",310],{"__ref":311},"Asset:1714",["null","__typename",46,"Asset",313],{"__ref":314},"Asset:1341",["null","__typename",46,"Asset",316],{"__ref":317},"Asset:1057",["null","__typename",46,"Asset",319],{"__ref":320},"Asset:6877",["null","__typename",46,"Asset",322],{"__ref":323},"Asset:654",["null","__typename",46,"Asset",325],{"__ref":326},"Asset:718",["null","__typename",46,"Asset",328],{"__ref":329},"Asset:5233",["null","__typename",46,"Asset",331],{"__ref":332},"Asset:1321",["null","__typename",46,"Asset",334],{"__ref":335},"Asset:8999",["null","__typename",46,"Asset",337],{"__ref":338},"Asset:8204",["null","__typename",46,"Asset",340],{"__ref":341},"Asset:6579",["null","__typename",46,"Asset",343],{"__ref":344},"Asset:6808",["null","__typename",46,"Asset",346],{"__ref":347},"Asset:6526",["null","__typename",46,"Asset",349],{"__ref":350},"Asset:811",["null","__typename",46,"Asset",352],{"__ref":353},"Asset:5241",["null","__typename",46,"Asset",355],{"__ref":356},"Asset:1588",["null","__typename",46,"Asset",358],{"__ref":359},"Asset:6821",["null","__typename",46,"Asset",361],{"__ref":362},"Asset:1568",["null","__typename",46,"Asset",364],{"__ref":365},"Asset:1533",["null","__typename",367,"Box({\"where\":{\"slug\":{\"_eq\":\"history\"}}})",368],"Query",[369],{"__ref":370},"Box:144",{},["Reactive",373],{"$sviewportState":374,"$si18n:cached-locale-configs":375,"$si18n:resolved-locale":380,"$sstreamer-mode":43,"$scrisp-chat-ready":43,"$scrisp-chat-started":43,"$scrisp-chat-unavailable":43,"$ssettings-modal-open":43,"$scase-promo-code":40},"desktop",{"ru":376,"en":378},{"fallbacks":377,"cacheable":227},[],{"fallbacks":379,"cacheable":227},[],"",["Set"],["ShallowReactive",383],{"site-sounds":40,"site-content:RU":40,"server-time":40,"user-daily-deposit":40,"box-history":40},"/ru/case/history",{"user":386,"auth":400,"site-sounds":401,"deposit":416,"case-result":417,"case-session":424},{"id":387,"username":389,"crispUuid":391,"role":392,"balance":393,"steamId":394,"privacy":395,"tradeUrl":396,"avatar":397,"isWelcomeBoxOpened":399},["EmptyRef",388],"null",["EmptyRef",390],"\"\"",["EmptyRef",390],["EmptyRef",388],["EmptyRef",388],["EmptyRef",388],["EmptyRef",388],["EmptyRef",388],["Ref",398],"/assets/images/all/user-avatar-default.jpg",["EmptyRef",388],{},{"urls":402},["Ref",403],["Reactive",404],{"alertNotification":405,"assetSelect":406,"contractProcess":407,"rouletteEnd":408,"rouletteSlot":409,"startCaseUpgrade":410,"successAction":411,"upgradeFailed":412,"upgradeReset":413,"upgradeSuccess":414,"sell":415},"/assets/sounds/alert-notification.mp3","/assets/sounds/asset-select.mp3","/assets/sounds/contract-process.mp3","/assets/sounds/roulette-end.mp3","/assets/sounds/roulette-slot.mp3","/assets/sounds/start-case-upgrade.mp3","/assets/sounds/success-action.mp3","/assets/sounds/upgrade-failed.mp3","/assets/sounds/upgrade-reset.mp3","/assets/sounds/upgrade-success.mp3","/assets/sounds/skin-sell.wav",{},{"result":418,"soldItems":419,"activeOpenCount":422},["EmptyRef",388],["Ref",420],["Reactive",421],[],["EmptyRef",423],"0",{"isFast":425,"variant":427,"isAnimationPlaying":429,"triggerOpen":430,"isOpenLocked":431},["EmptyRef",426],"false",["Ref",428],"1",["EmptyRef",426],["EmptyRef",426],["EmptyRef",426]]</script>
+<script>window.__NUXT__={};window.__NUXT__.config={public:{siteUrl:"https://dogdrop.io",maintenanceMode:false,disabledFeatures:"contracts,giveaways",crispId:"3f4608e6-1e26-4959-9ebe-ba7feda439f7",partnersUrl:"https://dogdrop.partners",crispWsProxy:"wss://dogdrop.io/crisp-relay",graphqlRelayHttp:"https://dogdrop.io/relay",graphqlHasuraWs:"wss://dogdrop.io/graphql",graphqlRelayWs:"wss://dogdrop.dev/relay",graphqlBackendWs:"wss://dogdrop.io/api/graphql",yandexMetrikaId:109616924,graphqlHasuraHttp:"https://dogdrop.io/graphql",graphqlBackendHttp:"https://dogdrop.io/api/graphql",imagesCdn:"https://dogdrop.io/cdn",piniaPluginPersistedstate:{storage:"cookies",cookieOptions:{sameSite:"lax"}},i18n:{baseUrl:"https://dogdrop.io",defaultLocale:"ru",rootRedirect:"",redirectStatusCode:302,skipSettingLocaleOnNavigate:false,locales:[{code:"ru",language:"ru",name:"Русский"},{code:"en",language:"en",name:"English"}],detectBrowserLanguage:{alwaysRedirect:false,cookieCrossOrigin:false,cookieDomain:"",cookieKey:"i18n_redirected",cookieSecure:false,fallbackLocale:"",redirectOn:"root",useCookie:true},experimental:{localeDetector:"",typedPages:true,typedOptionsAndMessages:false,alternateLinkCanonicalQueries:true,devCache:false,cacheLifetime:"",stripMessagesPayload:false,preload:false,strictSeo:false,nitroContextDetection:true},domainLocales:{ru:{domain:""},en:{domain:""}}}},app:{baseURL:"/",buildId:"7c1592dc-1dc3-4353-89a4-91d2a397e23e",buildAssetsDir:"/_nuxt/",cdnURL:""}}</script></body></html>
